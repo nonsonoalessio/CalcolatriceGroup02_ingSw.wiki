@@ -6,6 +6,10 @@ _Si rimanda alla [sezione dedicata](https://github.com/nonsonoalessio/Calcolatri
 
 _Si rimanda alla [sezione dedicata](https://github.com/users/nonsonoalessio/projects/3/views/2)._
 
+# Work Breakdown Structure (WBS)
+
+![Work Breakdown Structure](https://github.com/nonsonoalessio/CalcolatriceGroup02_ingSw/blob/main/docs/projectPlanning/wbs.png?raw=true)
+
 # Diagramma di Gantt
 
 _Si rimanda alla [sezione dedicata](https://github.com/users/nonsonoalessio/projects/3/views/1)._
