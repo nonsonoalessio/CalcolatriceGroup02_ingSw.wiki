@@ -34,4 +34,4 @@ Inoltre, si è considerata come altamente probabile l'evenienza per la quale si 
 
 La principale risorsa impiegata è il tempo dei componenti del gruppo; non vi è la necessità di allocare ulteriori risorse, quali costi, spazi di lavoro o risorse (utilizzando piattaforme gratuite e preferendo tecniche di "remote working" quando non vi è la possibilità di incontrarsi di persona).
 
-Il gruppo intende utilizzare le ore residue del corso per portare a termine il progetto, impegnandosi a lavorare anche in orari al di fuori del corso stesso, per non meno di 15 ore settimanali.
+Il gruppo intende utilizzare le ore residue del corso per portare a termine il progetto, impegnandosi a lavorare anche in orari al di fuori del corso stesso, per non meno di 25 ore settimanali.
