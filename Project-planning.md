@@ -1,10 +1,15 @@
 # Milestones
 
-_Si rimanda alla [sezione dedicata](https://github.com/nonsonoalessio/CalcolatriceGroup02_ingSw/milestones)._
+1. Project management;
+2. Analisi dei requisiti: _termine dell'analisi dei requisiti e preparazione dei documenti necessari_;
+3. Preparazione documentazione UML: _termine della documentazione UML (class diagram, use case diagram, sequence diagram...), sotto forma di codice PUML+export immagini_;
+4. Stesura delle classi core: _termine della scrittura delle classi che fungeranno da "libreria" per l'applicazione_;
+5. Implementazione delle interfacce: _termine della scrittura delle classi che serviranno per la realizzazione delle interfacce (CLI + GUI)_;
+6. Release: _termine delle attività di integration & testing, release di una versione stabile dell'applicativo_.
 
 # Task list
 
-[Task list](blob:https://github.com/05e54e40-2e87-4b97-af81-542cc10c1f7b)
+![Tasks list.](https://github.com/nonsonoalessio/CalcolatriceGroup02_ingSw/blob/main/docs/projectPlanning/TasksList.jpg)
 
 # Work Breakdown Structure (WBS)
 
@@ -12,7 +17,7 @@ _Si rimanda alla [sezione dedicata](https://github.com/nonsonoalessio/Calcolatri
 
 # Diagramma di Gantt
 
-
+![Diagramma di Gantt.](https://github.com/nonsonoalessio/CalcolatriceGroup02_ingSw/blob/main/docs/projectPlanning/GanttsChart.jpg)
 
 # Analisi dei rischi
 
