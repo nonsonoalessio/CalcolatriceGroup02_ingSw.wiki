@@ -4,7 +4,7 @@ _Si rimanda alla [sezione dedicata](https://github.com/nonsonoalessio/Calcolatri
 
 # Task list
 
-_Si rimanda alla [sezione dedicata](https://github.com/users/nonsonoalessio/projects/3/views/2)._
+[Task list](blob:https://github.com/05e54e40-2e87-4b97-af81-542cc10c1f7b)
 
 # Work Breakdown Structure (WBS)
 
@@ -12,7 +12,7 @@ _Si rimanda alla [sezione dedicata](https://github.com/users/nonsonoalessio/proj
 
 # Diagramma di Gantt
 
-_Si rimanda alla [sezione dedicata](https://github.com/users/nonsonoalessio/projects/3/views/1)._
+
 
 # Analisi dei rischi
 
