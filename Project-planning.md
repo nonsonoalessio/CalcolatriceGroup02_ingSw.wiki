@@ -32,6 +32,6 @@ Inoltre, si è considerata come altamente probabile l'evenienza per la quale si 
 
 # Allocazione delle risorse
 
-La principale risorsa impiegata è il tempo dei componenti del gruppo; non vi è la necessità di allocare ulteriori risorse, quali costi, spazi di lavoro o risorse (utilizzando piattaforme gratuite e preferendo tecniche di "remote working" quando non vi è la possibilità di incontrarsi di persona).
+La principale risorsa impiegata è il tempo dei componenti del gruppo; non vi è la necessità di allocare ulteriori risorse, quali costi, spazi di lavoro, costi di licenze software etc. (utilizzando piattaforme gratuite e preferendo tecniche di "remote working" quando non vi è la possibilità di incontrarsi di persona).
 
 Il gruppo intende utilizzare le ore residue del corso per portare a termine il progetto, impegnandosi a lavorare anche in orari al di fuori del corso stesso, per non meno di 25 ore settimanali.
