@@ -9,6 +9,8 @@
 
 # Task list
 
+_Consulta la [risorsa originale](https://github.com/users/nonsonoalessio/projects/3/views/2) (include descrizione dei tasks)._
+
 ![Tasks list.](https://github.com/nonsonoalessio/CalcolatriceGroup02_ingSw/blob/main/docs/projectPlanning/TasksList.jpg)
 
 # Work Breakdown Structure (WBS)
@@ -16,6 +18,8 @@
 ![Work Breakdown Structure](https://github.com/nonsonoalessio/CalcolatriceGroup02_ingSw/blob/main/docs/projectPlanning/wbs.png?raw=true)
 
 # Diagramma di Gantt
+
+_Consulta la [risorsa originale](https://github.com/users/nonsonoalessio/projects/3/views/1)._
 
 ![Diagramma di Gantt.](https://github.com/nonsonoalessio/CalcolatriceGroup02_ingSw/blob/main/docs/projectPlanning/GanttsChart.jpg)
 
