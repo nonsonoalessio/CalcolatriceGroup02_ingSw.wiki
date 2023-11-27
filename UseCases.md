@@ -23,6 +23,16 @@ l'utente digita sqr: Square Root Operations , effettua la radice quadrata
 **PRECONDIZIONE:**
 ---
 ### 2. Variable Management
+**ID**: STACK-xx\
+**DESCRIZIONE**: Il sistema implementa un meccanismo di funzionamento basato sullo stack.\
+**PRECONDIZIONI**: Con le interfacce a disposizione, l'utente deve poter inserire una funzione di gestione dello stack.\
+**SEQUENZE ORDINATE**\
+*STEP 1*: L'utente deve poter utilizzare la funzione 'Clear' per rimuovere tutti gli elementi dallo stack delle operazioni.\
+*STEP 2*: L'utente deve poter utilizzare la funzione 'Over' per inserire una copia del penultimo elemento dallo stack delle operazioni.\
+*STEP 3*: L'utente deve poter utilizzare la funzione 'Drop' per eliminare l'ultimo elemento inserito nello stack delle operazioni.\
+*STEP 4*: L'utente deve poter utilizzare la funzione 'Swap' per scambiare gli ultiimi due elementi inseriti nello stack delle operazioni.\
+*STEP 5*: L'utente
+```
 
 ---
 ### 3. Stack Manipulation
