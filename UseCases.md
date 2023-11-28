@@ -10,7 +10,9 @@
    1. Viene prelevato il primo elemento inserito nello stack, il secondo e l'operando.
    2. Viene effettuata la somma tra il primo elemento e il secondo, riconoscendo l'operatore somma al terzo posto. 
  
-*Quest'operazione non solleva eccezioni.*
+*Quest'operazione può sollevare: 
+1. "Stack Vuoto" [**ID: NE-01**]*
+ 2. "Non Abbastanza Elementi" [**ID: NE-02**]*
 ***
 
  - **Subtract Operations** [ **ID: CAL-02** ] : effettua la sottrazione di due operandi, prelevandoli dallo stack e sottraendoli, secondo la seguente modalità:
