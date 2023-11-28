@@ -118,7 +118,9 @@
 ***
  - **Push last element** [ **ID: STACK-03** ] , Attraverso la funzione Stack.Pop() , viene prelevato l'ultimo elemento inserito nello Stack e viene salvato in una variabile. 
 
-*Quest'Operazione potrebbe sollevare l'eccezione: "Stack Vuoto" [**ID: NE-01**]*
+*Quest'Operazione potrebbe sollevare le eccezioni:\
+ 1. "Stack Vuoto" [**ID: NE-01**]*
+ 2. "Non Abbastanza Elementi" [**ID: NE-02**]
 
 ***
  - **Exchange last two elements** [ **ID: STACK-04** ] , La posizione dell'ultimo elemento dello Stack viene scambiata con il penultimo attraverso il seguente processo:
@@ -166,20 +168,24 @@
 
 ---
 
-## 2. Variable Management [ **ID: STACK-xx** ]
-**DESCRIZIONE**: Il sistema implementa un meccanismo di funzionamento basato sullo stack con logica **First In First Out**, su cui possono essere effettuate le seguenti operazioni:
+# 3. Variable Management [ **ID: VAR-xx** ]
+**DESCRIZIONE**: Vengono descritte le operazioni che implicano l'utilizzo di variabili a disposizione dell'utente, permettendogli di salvare elementi fino a 26 elementi dallo Stack contemporaneamente .
 
- - **Clear Stack** [ **ID: STACK-01** ] , elimina tutti gli elementi nello stack attraverso la funzione Stack.clear() della libreria $java.util$, rendendo lo stack vuoto.
+ - **Save into a variable top stack element** [ **ID: VAR-01** ] , Salva in una variabile l'ultimo elemento inserito dall'utente all'interno dello stack attraverso l'operazione di Push(). Successivamente, attraverso l'interfaccia verrà visualizzato in una sezione apposita alle variabili.
 
-*Quest'Operazione non solleva eccezioni.*
+*Quest'Operazione potrebbe sollevare le eccezioni:\
+ 1. "Stack Vuoto" [**ID: NE-01**]*
+ 2. "Non Abbastanza Elementi" [**ID: NE-02**]
+ 3. "Variabile non inizializzata" [**ID:NI-01**]
+
 
 ***
- - **Drop last element** [ **ID: STACK-02** ] , Elimina l'ultimo elemento presente nello stack , attraverso la funzione Stack.remove(int index) della libreria $java.util$
+ - **Drop last element** [ **ID: VAR-01** ] , Elimina l'ultimo elemento presente nello stack , attraverso la funzione Stack.remove(int index) della libreria $java.util$
 
 *Quest'Operazione potrebbe sollevare l'eccezione: "" [**ID: NI-xx**]*
 
 ***
- - **Push last element** [ **ID: STACK-03** ] , Attraverso la funzione Stack.Pop() , viene prelevato l'ultimo elemento inserito nello Stack e viene salvato in una variabile. 
+ - **Push last element** [ **ID: VAR-01** ] , Attraverso la funzione Stack.Pop() , viene prelevato l'ultimo elemento inserito nello Stack e viene salvato in una variabile. 
 
 *Quest'Operazione potrebbe sollevare l'eccezione: "" [**ID: NI-xx**]*
 
