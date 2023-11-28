@@ -169,7 +169,7 @@
 ---
 
 # 3. Variable Management [ **ID: VAR-xx** ]
-**DESCRIZIONE**: Vengono descritte le operazioni che implicano l'utilizzo di variabili a disposizione dell'utente, permettendogli di salvare elementi fino a 26 elementi dallo Stack contemporaneamente .
+**DESCRIZIONE**: Vengono descritte le operazioni che implicano l'utilizzo di variabili a disposizione dell'utente, permettendogli di salvare fino a 26 elementi contemporaneamente .
 
  - **Save into a variable top stack element** [ **ID: VAR-01** ] , Salva in una variabile l'ultimo elemento inserito dall'utente all'interno dello stack attraverso l'operazione di Push(). Successivamente, attraverso l'interfaccia verrà visualizzato in una sezione apposita alle variabili.
 
@@ -180,27 +180,24 @@
 
 
 ***
- - **Drop last element** [ **ID: VAR-01** ] , Elimina l'ultimo elemento presente nello stack , attraverso la funzione Stack.remove(int index) della libreria $java.util$
+ - **Add last stack element to this variable** [ **ID: VAR-02** ] , salva l'ultimo elemento inserito dall'utente nello stack in una variabile, rendendola a disposizione dell'utente.
 
-*Quest'Operazione potrebbe sollevare l'eccezione: "" [**ID: NI-xx**]*
-
-***
- - **Push last element** [ **ID: VAR-01** ] , Attraverso la funzione Stack.Pop() , viene prelevato l'ultimo elemento inserito nello Stack e viene salvato in una variabile. 
-
-*Quest'Operazione potrebbe sollevare l'eccezione: "" [**ID: NI-xx**]*
+*Quest'Operazione potrebbe sollevare le eccezioni:\
+ 1. "Stack Vuoto" [**ID: NE-01**]*
+ 2. "Non Abbastanza Elementi" [**ID: NE-02**]
+ 3. "Variabile non inizializzata" [**ID:NI-01**]
 
 ***
- - **Exchange last two elements** [ **ID: STACK-04** ] , La posizione dell'ultimo elemento dello Stack viene scambiata con il penultimo attraverso il seguente processo:
-   1. **Pop() ultimo elemento** : viene prelevato l'ultimo elemento e salvato in una variabile temporanea 1. L'ultimo elemento corrente ora sarà il 
- penultimo.
-   2. **Pop() ultimo elemento corrente** : viene prelevato l'ultimo elemento corrente e salvato in una variabile temporanea 2.
-   3. **Push()** elemento in variabile temporanea 1.
-   4. **Push()** elemento in variabile temporanea 2.
+ - **Push variable value to stack** [ **ID: VAR-03** ] , viene prelevato il valore contenente in una variabile inizializzata con esso e viene aggiunto allo Stack attraverso il metodo Stack.push(variabile)
 
-*Quest'Operazione potrebbe sollevare l'eccezione: "" [**ID: NI-xx**]*
+*Quest'Operazione potrebbe sollevare le eccezioni:\
+ 1. "Stack Vuoto" [**ID: NE-01**]*
+ 2. "Non Abbastanza Elementi" [**ID: NE-02**]
+ 3. "Variabile non inizializzata" [**ID:NI-01**]
 
 ***
- - **Push second-last element** [ **ID: STACK-05** ] , Attraverso la funzione Stack.Pop() , viene prelevato il penultimo elemento inserito nello Stack e viene salvato in una variabile.
+ 
+ - **Subtract last stack element to this variable** [ **ID: STACK-05** ] , Attraverso la funzione Stack.Pop() , viene prelevato l'ultimo elemento inserito nello Stack e viene sottratto al valore di una variabile contenente un valore salvato dall'utente in precedenza, conservando il risultato nella stessa variabile.
 
 *Quest'Operazione potrebbe sollevare l'eccezione: "" [**ID: NI-xx**]*
 
