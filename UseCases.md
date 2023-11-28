@@ -108,12 +108,24 @@
  - **Clear Stack** [ **ID: STACK-01** ] , elimina tutti gli elementi nello stack attraverso la funzione Stack.clear() della libreria $java.util$, rendendo lo stack vuoto.
 
 *Quest'Operazione non solleva eccezioni.*
+
 ***
  - **Drop last element** [ **ID: STACK-02** ] , Elimina l'ultimo elemento presente nello stack , attraverso la funzione Stack.remove(int index) della libreria $java.util$
+
+*Quest'Operazione potrebbe sollevare l'eccezione: "Stack Vuoto" [**ID: NE-01**]*
+
 ***
- - **Push last element** [ **ID: STACK-03** ] , 
+ - **Push last element** [ **ID: STACK-03** ] , Attraverso la funzione Stack.Pop() , viene prelevato l'ultimo elemento inserito nello Stack e viene salvato in una variabile. 
+
+*Quest'Operazione potrebbe sollevare l'eccezione: "Stack Vuoto" [**ID: NE-01**]*
+
 ***
- - **Exchange last two elements** [ **ID: STACK-04** ] , 
+ - **Exchange last two elements** [ **ID: STACK-04** ] , La posizione dell'ultimo elemento dello Stack viene scambiata con il penultimo attraverso il seguente processo:
+  1. **Pop() ultimo elemento** : viene prelevato l'ultimo elemento e salvato in una variabile temporanea 1. L'ultimo elemento corrente ora sarà il penultimo.
+  2. **Pop() ultimo elemento corrente** : viene prelevato l'ultimo elemento corrente e salvato in una variabile temporanea 2.
+  3. **Push()** elemento in variabile temporanea 1.
+  4. **Push()** elemento in variabile temporanea 2.
+
 ***
  - **Push second-last element** [ **ID: STACK-05** ] , 
 ***
