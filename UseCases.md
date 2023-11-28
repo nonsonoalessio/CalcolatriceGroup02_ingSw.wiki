@@ -103,7 +103,7 @@
 
 ---
 
-## 2. Stack Manipulation [ **ID: STACK-xx** ]
+# 2. Stack Manipulation [ **ID: STACK-xx** ]
 **DESCRIZIONE**: Il sistema implementa un meccanismo di funzionamento basato sullo stack con logica **First In First Out**, su cui possono essere effettuate le seguenti operazioni:
 
  - **Clear Stack** [ **ID: STACK-01** ] , elimina tutti gli elementi nello stack attraverso la funzione Stack.clear() della libreria $java.util$, rendendo lo stack vuoto.
