@@ -138,7 +138,7 @@
 
 ***
 
-"**Not enough items in Stack Condition**" [**ID: NE-xx**]: Insieme di condizioni per cui potrebbe essere sollevata una delle eccezioni sovracitate.
+"**Not enough items in Stack Conditions**" [**ID: NE-xx**]: Insieme di condizioni per cui potrebbe essere sollevata una delle eccezioni sovracitate.
 
 ***
 
@@ -151,19 +151,17 @@
 
 **Sequenza Ordinata:**
 
-*STEP 1*: L'utente deve poter utilizzare la funzione 'Clear' per rimuovere tutti gli elementi dallo stack delle operazioni.
+*STEP 1*: L'utente inserisce da input un operazione.
 
 
-*STEP 2*: L'utente deve poter utilizzare la funzione 'Over' per inserire una copia del penultimo elemento dallo stack delle operazioni.
+*STEP 2*: L'operazione viene controllata attraverso *"Not enough items in Stack Condition"*
 
 
-*STEP 3*: L'utente deve poter utilizzare la funzione 'Drop' per eliminare l'ultimo elemento inserito nello stack delle operazioni.
+*STEP 3*: Se l'operazione non solleva alcuna eccezione, essa viene eseguita sulla struttura dati Stack.
 
 
-*STEP 4*: L'utente deve poter utilizzare la funzione 'Swap' per scambiare gli ultiimi due elementi inseriti nello stack delle operazioni.
 
-
-*STEP 5*: L'utente
+**POSTCONDIZIONE**: L'utente può inserire un altra operazione sullo stack o inserire un elemento al suo interno.
 
 
 ---
