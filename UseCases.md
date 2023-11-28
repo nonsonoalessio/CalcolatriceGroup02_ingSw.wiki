@@ -197,9 +197,11 @@
 
 ***
  
- - **Subtract last stack element to this variable** [ **ID: STACK-05** ] , Attraverso la funzione Stack.Pop() , viene prelevato l'ultimo elemento inserito nello Stack e viene sottratto al valore di una variabile contenente un valore salvato dall'utente in precedenza, conservando il risultato nella stessa variabile.
+ - **Subtract last stack element to this variable** [ **ID: STACK-05** ] , Attraverso la funzione Stack.Pop() , viene prelevato l'ultimo elemento inserito nello Stack e viene sottratto al valore di una variabile inizializzata ad un valore salvato dall'utente in precedenza, conservando il risultato nella stessa.
 
-*Quest'Operazione potrebbe sollevare l'eccezione: "" [**ID: NI-xx**]*
+ 1. "Stack Vuoto" [**ID: NE-01**]*
+ 2. "Non Abbastanza Elementi" [**ID: NE-02**]
+ 3. "Variabile non inizializzata" [**ID:NI-01**]
 
 
 ***
@@ -208,22 +210,27 @@
 
 ***
 
-**PRECONDIZIONI**: 
- 1. L'utente sceglie l'interfaccia a disposizione.
- 2. Attraverso essa, deve aggiungere almeno un elemento allo stack per effettuare tutte le operazioni esclusa "Clear".\
- 3. l'elemento verrà salvato all'interno dello stack con il metodo Stack.push(input).\
+**PRECONDIZIONE**: 
+ 1.  Lo Stack deve contenere almeno un elemento.
+
  
 
 
 **Sequenza Ordinata:**
 
-*STEP 1*: 
+*STEP 1*: L'utente sceglie la variabile in cui salvare l'elemento.
 
 
-*STEP 2*: 
+*STEP 2*: l'utente digita in input / clicca il pulsante per salvare l'elemento nella variabile scelta.
 
 
-*STEP 3*: 
+*STEP 3*: Viene controllata la *"Not initialised Variable Condition"*.
+
+*STEP 4*: Se non vi è alcuna eccezione sollevata, viene prelevato un elemento dallo stack.
+
+*STEP 5*: *STEP 4*: Viene controllata la *"Not initialised Variable Condition"*.
+
+*STEP 4*: Se non vi è alcuna eccezione sollevata, viene prelevato un elemento dallo stack.
 
 
 
