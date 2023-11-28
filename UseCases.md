@@ -27,12 +27,12 @@
   1. *Entrambi i numeri di natura complessa:* viene effettuata una moltiplicazione membro a membro, considerando la seguente operazione aritmetica:\
      1. Parte Reale: moltiplicazione parte reale *Primo operando* con parte reale del *Secondo operando*
      2. Parte Immaginaria: SOTTRAZIONE tra: (Parte Reale del Primo * Somma Del Secondo) e (Parte Immaginaria del Primo * Parte Immaginaria del Secondo)\
-  2. *Entrambi i numeri sono Reali:* viene effettuata la seguente moltiplicazione considerando solamente la parte reale:\
+  2. *Entrambi i numeri sono Reali:* viene effettuata la seguente moltiplicazione considerando solamente la parte reale:
      1. Parte Reale:  Parte Reale del Primo Operando * Parte Reale del Secondo Operando
      2. Parte Immaginaria: 0
   3. *Numero Immaginario e Numero Complesso* : Addizione di due moltiplicazioni:
      1. Parte Reale: Operando Reale * Parte Reale Secondo Operando
-     2. Parte Immaginaria: Operando Reale * Parte Immaginaria Secondo Operando\
+     2. Parte Immaginaria: Operando Reale * Parte Immaginaria Secondo Operando
 
 *Quest'operazione non solleva eccezioni.*
 ***
@@ -43,7 +43,7 @@
      1. Primo Numero: _Parte Reale = a , Parte Immaginaria = b_ .
      2. Secondo Numero: _Parte Reale = c , Parte Immaginaria = d_.
      3. Divisore: $(c * c + d * d)$
-  2. Risultato : Parte Reale : $\frac{(a * c + b * d)}{divisore}$  , Parte Immaginaria: $\frac{(b * c - a * d)}{divisore}$ . \n
+  2. Risultato : Parte Reale : $\frac{(a * c + b * d)}{divisore}$  , Parte Immaginaria: $\frac{(b * c - a * d)}{divisore}$ . 
 
 *Eccezioni possibili:*
    - **divisione per 0**
@@ -161,29 +161,70 @@
 
 
 
-**POSTCONDIZIONE**: L'utente può inserire un altra operazione sullo stack o inserire un elemento al suo interno.
+**POSTCONDIZIONE**: L'utente può inserire un' altra operazione sullo stack o inserire un elemento al suo interno.
 
 
 ---
 
-### 3. Stack Manipulation
+## 2. Variable Management [ **ID: STACK-xx** ]
+**DESCRIZIONE**: Il sistema implementa un meccanismo di funzionamento basato sullo stack con logica **First In First Out**, su cui possono essere effettuate le seguenti operazioni:
 
-**ID**: STACK-xx
+ - **Clear Stack** [ **ID: STACK-01** ] , elimina tutti gli elementi nello stack attraverso la funzione Stack.clear() della libreria $java.util$, rendendo lo stack vuoto.
 
-**DESCRIZIONE**: Il sistema implementa un meccanismo di funzionamento basato sullo stack.
+*Quest'Operazione non solleva eccezioni.*
 
-**PRECONDIZIONI**: Con le interfacce a disposizione, l'utente deve poter inserire una funzione di gestione dello stack.
+***
+ - **Drop last element** [ **ID: STACK-02** ] , Elimina l'ultimo elemento presente nello stack , attraverso la funzione Stack.remove(int index) della libreria $java.util$
 
-**SEQUENZE ORDINATE**
+*Quest'Operazione potrebbe sollevare l'eccezione: "" [**ID: NI-xx**]*
 
-*STEP 1*: L'utente deve poter utilizzare la funzione 'Clear' per rimuovere tutti gli elementi dallo stack delle operazioni.
+***
+ - **Push last element** [ **ID: STACK-03** ] , Attraverso la funzione Stack.Pop() , viene prelevato l'ultimo elemento inserito nello Stack e viene salvato in una variabile. 
 
-*STEP 2*: L'utente deve poter utilizzare la funzione 'Over' per inserire una copia del penultimo elemento dallo stack delle operazioni.
+*Quest'Operazione potrebbe sollevare l'eccezione: "" [**ID: NI-xx**]*
 
-*STEP 3*: L'utente deve poter utilizzare la funzione 'Drop' per eliminare l'ultimo elemento inserito nello stack delle operazioni.
+***
+ - **Exchange last two elements** [ **ID: STACK-04** ] , La posizione dell'ultimo elemento dello Stack viene scambiata con il penultimo attraverso il seguente processo:
+   1. **Pop() ultimo elemento** : viene prelevato l'ultimo elemento e salvato in una variabile temporanea 1. L'ultimo elemento corrente ora sarà il 
+ penultimo.
+   2. **Pop() ultimo elemento corrente** : viene prelevato l'ultimo elemento corrente e salvato in una variabile temporanea 2.
+   3. **Push()** elemento in variabile temporanea 1.
+   4. **Push()** elemento in variabile temporanea 2.
 
-*STEP 4*: L'utente deve poter utilizzare la funzione 'Swap' per scambiare gli ultimi due elementi inseriti nello stack delle operazioni.
+*Quest'Operazione potrebbe sollevare l'eccezione: "" [**ID: NI-xx**]*
 
-*STEP 5*: L'utente
+***
+ - **Push second-last element** [ **ID: STACK-05** ] , Attraverso la funzione Stack.Pop() , viene prelevato il penultimo elemento inserito nello Stack e viene salvato in una variabile.
 
-```
+*Quest'Operazione potrebbe sollevare l'eccezione: "" [**ID: NI-xx**]*
+
+
+***
+
+"**Not initialised Variable Condition**" [**ID: NI-xx**]: Insieme di condizioni per cui una variabile non è inizializzata, portando al sollevamento di un'eccezione .
+
+***
+
+**PRECONDIZIONI**: 
+ 1. L'utente sceglie l'interfaccia a disposizione.
+ 2. Attraverso essa, deve aggiungere almeno un elemento allo stack per effettuare tutte le operazioni esclusa "Clear".\
+ 3. l'elemento verrà salvato all'interno dello stack con il metodo Stack.push(input).\
+ 
+
+
+**Sequenza Ordinata:**
+
+*STEP 1*: 
+
+
+*STEP 2*: 
+
+
+*STEP 3*: 
+
+
+
+**POSTCONDIZIONE**: 
+
+
+---
