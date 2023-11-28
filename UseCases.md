@@ -105,6 +105,7 @@
 
 ## 2. Stack Manipulation [ **ID: STACK-xx** ]
 **DESCRIZIONE**: Il sistema implementa un meccanismo di funzionamento basato sullo stack con logica **First In First Out**, su cui possono essere effettuate le seguenti operazioni:
+
  - **Clear Stack** [ **ID: STACK-01** ] , elimina tutti gli elementi nello stack attraverso la funzione Stack.clear() della libreria $java.util$, rendendo lo stack vuoto.
 
 *Quest'Operazione non solleva eccezioni.*
@@ -121,16 +122,25 @@
 
 ***
  - **Exchange last two elements** [ **ID: STACK-04** ] , La posizione dell'ultimo elemento dello Stack viene scambiata con il penultimo attraverso il seguente processo:
-  1. **Pop() ultimo elemento** : viene prelevato l'ultimo elemento e salvato in una variabile temporanea 1. L'ultimo elemento corrente ora sarà il penultimo.
-  2. **Pop() ultimo elemento corrente** : viene prelevato l'ultimo elemento corrente e salvato in una variabile temporanea 2.
-  3. **Push()** elemento in variabile temporanea 1.
-  4. **Push()** elemento in variabile temporanea 2.
+   1. **Pop() ultimo elemento** : viene prelevato l'ultimo elemento e salvato in una variabile temporanea 1. L'ultimo elemento corrente ora sarà il 
+ penultimo.
+   2. **Pop() ultimo elemento corrente** : viene prelevato l'ultimo elemento corrente e salvato in una variabile temporanea 2.
+   3. **Push()** elemento in variabile temporanea 1.
+   4. **Push()** elemento in variabile temporanea 2.
+
+*Quest'Operazione potrebbe sollevare l'eccezione: "Non Abbastanza Elementi" [**ID: NE-02**]*
 
 ***
- - **Push second-last element** [ **ID: STACK-05** ] , 
+ - **Push second-last element** [ **ID: STACK-05** ] , Attraverso la funzione Stack.Pop() , viene prelevato il penultimo elemento inserito nello Stack e viene salvato in una variabile.
+
+*Quest'Operazione potrebbe sollevare l'eccezione: "Non Abbastanza Elementi" [**ID: NE-02**]*
+
+
 ***
 
+"**Not enough items in Stack Condition**" [**ID: NE-xx**]: Insieme di condizioni per cui potrebbe essere sollevata una delle eccezioni sovracitate.
 
+***
 
 **PRECONDIZIONI**: Con le interfacce a disposizione, l'utente deve poter inserire una funzione di gestione dello stack.
 
