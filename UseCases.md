@@ -142,10 +142,14 @@
 
 ***
 
-**PRECONDIZIONI**: Con le interfacce a disposizione, l'utente deve poter inserire una funzione di gestione dello stack.
+**PRECONDIZIONI**: 
+ 1. L'utente sceglie l'interfaccia a disposizione.
+ 2. Attraverso essa, deve aggiungere almeno un elemento allo stack per effettuare tutte le operazioni esclusa "Clear".\
+ 3. l'elemento verrà salvato all'interno dello stack con il metodo Stack.push(input).\
+ 
 
 
-**SEQUENZE ORDINATE**
+**Sequenza Ordinata:**
 
 *STEP 1*: L'utente deve poter utilizzare la funzione 'Clear' per rimuovere tutti gli elementi dallo stack delle operazioni.
 
