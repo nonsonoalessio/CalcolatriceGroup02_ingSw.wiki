@@ -4,7 +4,7 @@
 **DESCRIZIONE:** Indica tutte le operazioni che possono essere effettuate sui numeri dall'utente, sia da Interfaccia Grafica che da Terminale.\
  Le operazioni possibili sono divise in due categorie, quali : 
 ### BINARY OPERATIONS: operazioni possibili solo con la presenza di due numeri. 
-***
+
 
  - **Sum Operations** [ **ID: CAL-01** ] : effettua la somma di due operandi, prelevandoli dallo stack e sommandoli, secondo la seguente modalità:
    1. Viene prelevato il primo elemento inserito nello stack, il secondo e l'operando.
@@ -54,32 +54,43 @@
 
 
 ### UNARY OPERATIONS : operazioni possibili con la presenza di un solo numero.
-***
+
 
  **Invert Mark Operations** [ **ID: CAL-05** ] ,  effettua l'inversione del segno:
   1. Preleva l'elemento dallo stack, invertendone il segno.
+
+*Quest' operazione non solleva eccezioni*
   
 
- **Square Root Operations** [ **ID: CAL-06** ] , effettua la radice quadrata attraverso la formula di De Moivre :
-  1.  Calcolo di $\rho$ : radice quadrata di (Parte Reale al quadrato + Parte Immaginaria al quadrato ) 
-  2.  Calcolo di $\theta$  : $\arctan^2{(ParteImmaginaria*ParteReale)}$
-  3.  Calcolo di $New \rho$ : radice quadrata di $\rho$.
-  4.  Calcolo di $New \theta$ : $\frac{\theta}{2}$
-  5.  Parte Reale : $New \theta * \cos{New \theta}$
-  6.  Parte Immaginaria : $New \theta * \sin{New \theta}$ 
+ **Square Root Operations** [ **ID: CAL-06** ] , effettua la radice quadrata attraverso due metodi:
+1. la formula di De Moivre , applicabile solo per numeri complessi :
+   1.  Calcolo di $\rho$ : radice quadrata di (Parte Reale al quadrato + Parte Immaginaria al quadrato ) 
+   2.  Calcolo di $\theta$  : $\arctan^2{(ParteImmaginaria*ParteReale)}$
+   3.  Calcolo di $New \rho$ : radice quadrata di $\rho$.
+   4.  Calcolo di $New \theta$ : $\frac{\theta}{2}$
+   5.  Parte Reale : $New \theta * \cos{New \theta}$
+   6.  Parte Immaginaria : $New \theta * \sin{New \theta}$ 
+2. Radice Standard, applicabile per numeri reali:
+   1. sqr(numero).
 
+*Questa Operazione può sollevare la seguente eccezioni:*
+ 1. radice di 0 
 
-**PRECONDIZIONE:** L'utente deve inserire due numeri all'interno dello stack.
+***
+
+**PRECONDIZIONE:** *L'utente deve inserire 1 o due numeri all'interno dello Stack di elementi in base alla natura dell'operatore (Binario o Unario).*
 
 
 
 **Sequenza Ordinata:**
 
-*STEP1:* l'utente digita un operando, quali possono essere:
+*STEP1:* l'utente digita un operando.
 
 *STEP2:* l'operando viene salvato nello stack.
 
 *STEP3:* lo stack preleva i numeri e l'operando, effettuando l'operazione
+
+- *STEP3.1:* il programma potrebbe terminare per una delle eccezioni sovracitate. 
 
 *STEP4:*  l'operazione viene salvata attraverso *Result Output*
 
@@ -87,16 +98,26 @@
 
 
 
-**PRECONDIZIONE:**
+**POSTCONDIZIONE:** L'utente può decidere di chiudere l'applicazione o effettuare altre operazioni.
 
 
 ---
 
-### 2. Variable Management
+## 2. Stack Manipulation [ **ID: STACK-xx** ]
+**DESCRIZIONE**: Il sistema implementa un meccanismo di funzionamento basato sullo stack con logica **First In First Out**, su cui possono essere effettuate le seguenti operazioni:
+ - **Clear Stack** [ **ID: STACK-01** ] , elimina tutti gli elementi nello stack attraverso la funzione Stack.clear() della libreria $java.util$, rendendo lo stack vuoto.
 
-**ID**: STACK-xx  
+*Quest'Operazione non solleva eccezioni.*
+***
+ - **Drop last element** [ **ID: STACK-02** ] , Elimina l'ultimo elemento presente nello stack , attraverso la funzione Stack.remove(int index) della libreria $java.util$
+***
+ - **Push last element** [ **ID: STACK-03** ] , 
+***
+ - **Exchange last two elements** [ **ID: STACK-04** ] , 
+***
+ - **Push second-last element** [ **ID: STACK-05** ] , 
+***
 
-**DESCRIZIONE**: Il sistema implementa un meccanismo di funzionamento basato sullo stack.
 
 
 **PRECONDIZIONI**: Con le interfacce a disposizione, l'utente deve poter inserire una funzione di gestione dello stack.
