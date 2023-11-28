@@ -224,17 +224,19 @@
 *STEP 2*: l'utente digita in input / clicca il pulsante per salvare l'elemento nella variabile scelta.
 
 
-*STEP 3*: Viene controllata la *"Not initialised Variable Condition"*.
+*STEP 3*: Viene controllata la *"Not enough items in Stack Conditions"*.
 
 *STEP 4*: Se non vi è alcuna eccezione sollevata, viene prelevato un elemento dallo stack.
+
+*STEP 5*: Il valore viene salvato all'interno della variabile.
 
 *STEP 5*: *STEP 4*: Viene controllata la *"Not initialised Variable Condition"*.
 
-*STEP 4*: Se non vi è alcuna eccezione sollevata, viene prelevato un elemento dallo stack.
+*STEP 4*: Se non vi è alcuna eccezione sollevata, il risultato sarà visibile nel programma, alla variabile corrispondente.
 
 
 
-**POSTCONDIZIONE**: 
+**POSTCONDIZIONE**: L'utente può scegliere di effettuare qualsiasi operazione.
 
 
 ---
