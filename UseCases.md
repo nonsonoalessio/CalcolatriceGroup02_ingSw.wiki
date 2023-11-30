@@ -1,244 +1,488 @@
-# Descrizione degli Use Cases
+%%
+Template: 
+# UC-xxx - Title
+## Descrizione
+## Precondizione
 
-## Performing Calculations [ **ID: CAL-xx** ]
-**DESCRIZIONE:** Indica tutte le operazioni che possono essere effettuate sui numeri dall'utente, sia da Interfaccia Grafica che da Terminale.\
- Le operazioni possibili sono divise in due categorie, quali : 
-### BINARY OPERATIONS: operazioni possibili solo con la presenza di due numeri. 
-
-
- - **Sum Operations** [ **ID: CAL-01** ] : effettua la somma di due operandi, prelevandoli dallo stack e sommandoli, secondo la seguente modalità:
-   1. Viene prelevato il primo elemento inserito nello stack, il secondo e l'operando.
-   2. Viene effettuata la somma tra il primo elemento e il secondo, riconoscendo l'operatore somma al terzo posto. 
- 
-*Quest'operazione può sollevare: 
-1. "Stack Vuoto" [**ID: NE-01**]*
- 2. "Non Abbastanza Elementi" [**ID: NE-02**]*
-***
-
- - **Subtract Operations** [ **ID: CAL-02** ] : effettua la sottrazione di due operandi, prelevandoli dallo stack e sottraendoli, secondo la seguente modalità:
-   1. Viene prelevato il primo elemento inserito nello stack, il secondo e l'operando.
-   2. Viene effettuata la somma tra il primo elemento e il secondo, riconoscendo l'operatore somma al terzo posto.
-
-*Quest'operazione non solleva eccezioni*
-***
+## Sequenza degli eventi
+## Postcondizione
+## Eccezione
+%%
 
 
- - **Multiply Operations** [ **ID: CAL-03** ] : effettua la moltiplicazione di due operandi, prelevandoli dallo stack e moltiplicandoli in base alla natura di essi.\
-     In particolare si possono verificare tre casi utili:
+# UC-000a - Interaction with GUI
 
-  1. *Entrambi i numeri di natura complessa:* viene effettuata una moltiplicazione membro a membro, considerando la seguente operazione aritmetica:\
-     1. Parte Reale: moltiplicazione parte reale *Primo operando* con parte reale del *Secondo operando*
-     2. Parte Immaginaria: SOTTRAZIONE tra: (Parte Reale del Primo * Somma Del Secondo) e (Parte Immaginaria del Primo * Parte Immaginaria del Secondo)\
-  2. *Entrambi i numeri sono Reali:* viene effettuata la seguente moltiplicazione considerando solamente la parte reale:
-     1. Parte Reale:  Parte Reale del Primo Operando * Parte Reale del Secondo Operando
-     2. Parte Immaginaria: 0
-  3. *Numero Immaginario e Numero Complesso* : Addizione di due moltiplicazioni:
-     1. Parte Reale: Operando Reale * Parte Reale Secondo Operando
-     2. Parte Immaginaria: Operando Reale * Parte Immaginaria Secondo Operando
+## Descrizione
 
-*Quest'operazione non solleva eccezioni.*
-***
+Questo use case prescrive che venga avviata l'interfaccia grafica dell'applicativo, conforme al design illustrato nell'allegato "Mockup_GUI".
 
+## Precondizione
 
- **Division Operations** [ **ID: CAL-04** ], effettua la divisione prelevando i primi due numeri dallo stack, Tenendo conto della seguente formula:
-  1. Indichiamo con :
-     1. Primo Numero: _Parte Reale = a , Parte Immaginaria = b_ .
-     2. Secondo Numero: _Parte Reale = c , Parte Immaginaria = d_.
-     3. Divisore: $(c * c + d * d)$
-  2. Risultato : Parte Reale : $\frac{(a * c + b * d)}{divisore}$  , Parte Immaginaria: $\frac{(b * c - a * d)}{divisore}$ . 
+L'applicativo deve essere chiuso.
 
-*Eccezioni possibili:*
-   - **divisione per 0**
-   - **forma indeterminata $\frac{0}{0}$** 
-***
+## Sequenza degli eventi
 
+1. L'utente avvii il programma.
 
+## Postcondizione
 
+Viene mostrata l'interfaccia grafica del programma, conforme al design illustrato nell'allegato "Mockup_GUI".
 
-### UNARY OPERATIONS : operazioni possibili con la presenza di un solo numero.
+L'utente può ora iniziare a dare input al programma.
 
+## Eccezioni
 
- **Invert Mark Operations** [ **ID: CAL-05** ] ,  effettua l'inversione del segno:
-  1. Preleva l'elemento dallo stack, invertendone il segno.
-
-*Quest' operazione non solleva eccezioni*
-  
-
- **Square Root Operations** [ **ID: CAL-06** ] , effettua la radice quadrata attraverso due metodi:
-1. la formula di De Moivre , applicabile solo per numeri complessi :
-   1.  Calcolo di $\rho$ : radice quadrata di (Parte Reale al quadrato + Parte Immaginaria al quadrato ) 
-   2.  Calcolo di $\theta$  : $\arctan^2{(ParteImmaginaria*ParteReale)}$
-   3.  Calcolo di $New \rho$ : radice quadrata di $\rho$.
-   4.  Calcolo di $New \theta$ : $\frac{\theta}{2}$
-   5.  Parte Reale : $New \theta * \cos{New \theta}$
-   6.  Parte Immaginaria : $New \theta * \sin{New \theta}$ 
-2. Radice Standard, applicabile per numeri reali:
-   1. sqr(numero).
-
-*Questa Operazione può sollevare la seguente eccezioni:*
- 1. radice di 0 
+Per questo use case non sono previste eccezioni.
 
 ***
 
-**PRECONDIZIONE:** *L'utente deve inserire 1 o due numeri all'interno dello Stack di elementi in base alla natura dell'operatore (Binario o Unario).*
+# UC-000b - Interaction with CLI
 
+## Descrizione
 
+Questo use case prescrive che venga avviata l'interfaccia da riga di comando dell'applicativo, conforme al design illustrato nell'allegato "Mockup_CLI".
 
-**Sequenza Ordinata:**
+## Precondizione
 
-*STEP1:* l'utente digita un operando.
+L'applicativo deve essere chiuso.
 
-*STEP2:* l'operando viene salvato nello stack.
+## Sequenza degli eventi
 
-*STEP3:* lo stack preleva i numeri e l'operando, effettuando l'operazione
+1. L'utente avvii il programma, da riga di comando, inserendo il flag `cli`.
 
-- *STEP3.1:* il programma potrebbe terminare per una delle eccezioni sovracitate. 
+## Postcondizione
 
-*STEP4:*  l'operazione viene salvata attraverso *Result Output*
+Viene mostrata l'interfaccia da riga di comando del programma, conforme al design illustrato nell'allegato "Mockup_CLI".
 
-*STEP5:* *Result Output* restituisce a video il risultato dell'operazione.
+L'utente può ora iniziare a dare input al programma.
 
+## Eccezioni
 
+Non sono previste eccezioni.
 
-**POSTCONDIZIONE:** L'utente può decidere di chiudere l'applicazione o effettuare altre operazioni.
+***
 
+# UC-001 - Input a number
+
+## Descrizione
+
+Lo use case descrive come deve comportarsi il sistema quando si deve prendere in input un numero.
+
+## Precondizione
+
+L'app deve essere avviata e in esecuzione.
+
+## Sequenza degli eventi
+
+### Per interfaccia grafica
+
+1. Se l'utente vuole inserire un numero complesso, prema il tasto `complex`;
+2. Si inserisca la parte reale;
+3. Se il numero è complesso, si inserisca la parte immaginaria fatta precedere dal segno
+	-  `+`, se la parte immaginaria è positiva;
+	-  `-`, se la parte immaginaria è negativa.
+4. Si inserisca il simbolo dell'unità immaginaria, premendo il simbolo `j`.
+
+### Per interfaccia da riga di comando
+
+1. L'utente inserisca il numero complesso, in notazione cartesiana.
+	1. Se l'utente immette unicamente la parte reale, la parte immaginaria deve essere `0`.
+	2. Se l'utente immette unicamente la parte immaginaria, la parte reale deve essere `0`.
+*Alternativamente*
+1. L'utente inserisca il nome dell'operazione da effettuare
+	- `sum`, per richiedere la somma;
+	- `sub`, per richiedere la sottrazione;
+	- `mol`, per richiedere la moltiplicazione;
+	- `div`, per richiedere la divisione;
+	- `sqrt`, per richiedere la radice quadrata;
+	- `inv`, per richiedere l'inversione del segno;
+	- `dup`, per richiedere la funzione `dup` dello stack;
+	- `drop`, per richiedere l'operazione `drop` dello stack;
+	- `swap`, per richiedere l'operazione `swap` dello stack;
+	- `over`, per richiedere l'operazione `over` dello stack;
+	- `+x`, per richiedere l'operazione di somma della variabile `x` con l'ultimo elemento dello stack;
+	- `-x`, per richiedere l'operazione di sottrazione della variabile `x` variabile con l'ultimo elemento dello stack;
+	- `>x`, per richiedere l'operazione di salvataggio dell'ultimo elemento della variabile `x` nello stack;
+	- `<x`, per richiedere l'operazione di push sullo stack della variabile `x`.
+## Postcondizione
+
+L'input viene mostrato, mentre viene inserito, a video. Al termine dell'operazione, il numero viene inserito nello stack.
+
+## Eccezioni
+
+### Per l'interfaccia da riga di comando
+
+1. L'input potrebbe non rappresentare un numero complesso 
+
+***
+
+# UC-002 - Push input to stack
+
+## Descrizione
+
+Si descrive come deve avvenire l'inserimento dell'input ricevuto nello stack.
+
+## Precondizione
+
+Deve essere stato inserito un valore in input.
+
+## Sequenza degli eventi
+
+1. Il numero viene inserito nell'ultima posizione dello stack.
+
+## Postcondizione
+
+Il numero è memorizzato in cima allo stack.
+
+## Eccezioni
+
+Non sono previste eccezioni.
 
 ---
-
-# 2. Stack Manipulation [ **ID: STACK-xx** ]
-**DESCRIZIONE**: Il sistema implementa un meccanismo di funzionamento basato sullo stack con logica **First In First Out**, su cui possono essere effettuate le seguenti operazioni:
-
- - **Clear Stack** [ **ID: STACK-01** ] , elimina tutti gli elementi nello stack attraverso la funzione Stack.clear() della libreria $java.util$, rendendo lo stack vuoto.
-
-*Quest'Operazione non solleva eccezioni.*
-
-***
- - **Drop last element** [ **ID: STACK-02** ] , Elimina l'ultimo elemento presente nello stack , attraverso la funzione Stack.remove(int index) della libreria $java.util$
-
-*Quest'Operazione potrebbe sollevare l'eccezione: "Stack Vuoto" [**ID: NE-01**]*
-
-***
- - **Push last element** [ **ID: STACK-03** ] , Attraverso la funzione Stack.Pop() , viene prelevato l'ultimo elemento inserito nello Stack e viene salvato in una variabile. 
-
-*Quest'Operazione potrebbe sollevare le eccezioni:\
- 1. "Stack Vuoto" [**ID: NE-01**]*
- 2. "Non Abbastanza Elementi" [**ID: NE-02**]
-
-***
- - **Exchange last two elements** [ **ID: STACK-04** ] , La posizione dell'ultimo elemento dello Stack viene scambiata con il penultimo attraverso il seguente processo:
-   1. **Pop() ultimo elemento** : viene prelevato l'ultimo elemento e salvato in una variabile temporanea 1. L'ultimo elemento corrente ora sarà il 
- penultimo.
-   2. **Pop() ultimo elemento corrente** : viene prelevato l'ultimo elemento corrente e salvato in una variabile temporanea 2.
-   3. **Push()** elemento in variabile temporanea 1.
-   4. **Push()** elemento in variabile temporanea 2.
-
-*Quest'Operazione potrebbe sollevare l'eccezione: "Non Abbastanza Elementi" [**ID: NE-02**]*
-
-***
- - **Push second-last element** [ **ID: STACK-05** ] , Attraverso la funzione Stack.Pop() , viene prelevato il penultimo elemento inserito nello Stack e viene salvato in una variabile.
-
-*Quest'Operazione potrebbe sollevare l'eccezione: "Non Abbastanza Elementi" [**ID: NE-02**]*
-
-
-***
-
-"**Not enough items in Stack Conditions**" [**ID: NE-xx**]: Insieme di condizioni per cui potrebbe essere sollevata una delle eccezioni sovracitate.
-
-***
-
-**PRECONDIZIONI**: 
- 1. L'utente sceglie l'interfaccia a disposizione.
- 2. Attraverso essa, deve aggiungere almeno un elemento allo stack per effettuare tutte le operazioni esclusa "Clear".\
- 3. l'elemento verrà salvato all'interno dello stack con il metodo Stack.push(input).\
- 
-
-
-**Sequenza Ordinata:**
-
-*STEP 1*: L'utente inserisce da input un operazione.
-
-
-*STEP 2*: L'operazione viene controllata attraverso *"Not enough items in Stack Condition"*
-
-
-*STEP 3*: Se l'operazione non solleva alcuna eccezione, essa viene eseguita sulla struttura dati Stack.
-
-
-
-**POSTCONDIZIONE**: L'utente può inserire un' altra operazione sullo stack o inserire un elemento al suo interno.
-
-
 ---
 
-# 3. Variable Management [ **ID: VAR-xx** ]
-**DESCRIZIONE**: Vengono descritte le operazioni che implicano l'utilizzo di variabili a disposizione dell'utente, permettendogli di salvare fino a 26 elementi contemporaneamente .
+# UC-101 - Somma: 
 
- - **Save into a variable top stack element** [ **ID: VAR-01** ] , Salva in una variabile l'ultimo elemento inserito dall'utente all'interno dello stack attraverso l'operazione di Push(). Successivamente, attraverso l'interfaccia verrà visualizzato in una sezione apposita alle variabili.
+## Descrzione:
 
-*Quest'Operazione potrebbe sollevare le eccezioni:\
- 1. "Stack Vuoto" [**ID: NE-01**]*
- 2. "Non Abbastanza Elementi" [**ID: NE-02**]
- 3. "Variabile non inizializzata" [**ID:NI-01**]
+Indica la somma tra due elementi inseriti dall'utente nello Stack delle operazioni
 
+## Precondizione:
 
-***
- - **Add last stack element to this variable** [ **ID: VAR-02** ] , salva l'ultimo elemento inserito dall'utente nello stack in una variabile, rendendola a disposizione dell'utente.
+L'utente deve aver inserito due numeri seguiti dall'operatore della somma '+'
 
-*Quest'Operazione potrebbe sollevare le eccezioni:\
- 1. "Stack Vuoto" [**ID: NE-01**]*
- 2. "Non Abbastanza Elementi" [**ID: NE-02**]
- 3. "Variabile non inizializzata" [**ID:NI-01**]
+## Sequenza degli eventi:
+1. L'utente inserisca i due elementi chiedendo al sistema di effettuare la somma.
+2. Si prelevi dallo stack delle operazioni i due elementi inseriti dall'utente.
+3. Il sistema effettui la somma tra numeri complessi, sommando quindi le parti reali e le unitá immaginarie.
+4. Lo Stack inserisca la risultante somma come ultimo elemento nello Stack delle operazioni.
 
-***
- - **Push variable value to stack** [ **ID: VAR-03** ] , viene prelevato il valore contenente in una variabile inizializzata con esso e viene aggiunto allo Stack attraverso il metodo Stack.push(variabile)
+## Postcondizioni
 
-*Quest'Operazione potrebbe sollevare le eccezioni:\
- 1. "Stack Vuoto" [**ID: NE-01**]*
- 2. "Non Abbastanza Elementi" [**ID: NE-02**]
- 3. "Variabile non inizializzata" [**ID:NI-01**]
+L'ultimo elemento dello Stack delle operazioni deve essere la risultante dell'operazione 'somma' effettuata
 
-***
- 
- - **Subtract last stack element to this variable** [ **ID: STACK-05** ] , Attraverso la funzione Stack.Pop() , viene prelevato l'ultimo elemento inserito nello Stack e viene sottratto al valore di una variabile inizializzata ad un valore salvato dall'utente in precedenza, conservando il risultato nella stessa.
-
- 1. "Stack Vuoto" [**ID: NE-01**]*
- 2. "Non Abbastanza Elementi" [**ID: NE-02**]
- 3. "Variabile non inizializzata" [**ID:NI-01**]
-
-
-***
-
-"**Not initialised Variable Condition**" [**ID: NI-xx**]: Insieme di condizioni per cui una variabile non è inizializzata, portando al sollevamento di un'eccezione .
-
-***
-
-**PRECONDIZIONE**: 
- 1.  Lo Stack deve contenere almeno un elemento.
-
- 
-
-
-**Sequenza Ordinata:**
-
-*STEP 1*: L'utente sceglie la variabile in cui salvare l'elemento.
-
-
-*STEP 2*: l'utente digita in input / clicca il pulsante per salvare l'elemento nella variabile scelta.
-
-
-*STEP 3*: Viene controllata la *"Not enough items in Stack Conditions"*.
-
-*STEP 4*: Se non vi è alcuna eccezione sollevata, viene prelevato un elemento dallo stack.
-
-*STEP 5*: Il valore viene salvato all'interno della variabile.
-
-*STEP 5*: *STEP 4*: Viene controllata la *"Not initialised Variable Condition"*.
-
-*STEP 4*: Se non vi è alcuna eccezione sollevata, il risultato sarà visibile nel programma, alla variabile corrispondente.
+## Eccezioni
 
 
 
-**POSTCONDIZIONE**: L'utente può scegliere di effettuare qualsiasi operazione.
+# UC-102 - Sottrazione:
 
+## Descrzione:
+
+Indica la sottrazione tra due elementi inseriti dall'utente nello stack delle operazioni.
+
+## Precondizione:
+
+L'utente deve aver inserito due numeri seguiti dall'operatore della sottrazione '-'
+
+## Sequenza degli eventi:
+
+1. L'utente inserisca i due elementi chiedendo al sistema di effettuare la sottrazione
+2. Si prelevi dallo stack delle operazioni i due elementi inseriti dall'utente.
+3- Il sistema effettui la sottrazione tra numeri complessi, sottraendo quindi le parti reali con le parti immaginarie.
+4- Lo Stack inserisca la risultante come ultimo elemento nello Stack delle operazioni.
+
+## Postcondizioni
+
+L'ultimo elemento dello Stack delle operazioni deve essere la risultante dell'operazione 'sottrazione' effettuata
+
+## Eccezioni
+
+
+# UC-103 - Moltiplicazione:
+
+##Descrizione:
+
+Indica la moltiplicazione tra due elementi inseriti dall'utente nello stack delle operazioni.
+
+## Precondizione: 
+
+L'utente deve aver inserito due numeri seguiti dall'operatore della moltiplicazione 'x'.
+
+## Sequenza degli eventi:
+
+1. L'utente inserisca i due elementi chiedendo al sistema di effettuare la moltiplicazione.
+2. Si prelevi dallo stack delle operazioni i due elementi inseriti dall'utente.
+3- Il sistema effettui la moltiplicazione tra numeri complessi. *DA FINIRE*
+4- Lo Stack inserisca la risultante come ultimo elemento nello Stack delle operazioni.
+
+## Postcondizioni
+
+L'ultimo elemento dello Stack delle operzioni deve essere la risultante dell'operazione 'moltiplicazione' effettuata.
+
+## Eccezioni
+
+# UC-104 - Divisione
+
+## Descrizione:
+
+Indica la divisione tra due elementi inseriti dall'utente nello stack delle operazioni.
+
+## Precondizione: 
+
+L'utente deve aver inserito due numeri seguiti dall'operatore della divisione '/'.
+
+## Sequenza degli eventi:
+
+1. L'utente inserisca i due elementi chiedendo al sistema di effettuare la divisione.
+2. Si prelevi dallo stack delle operazioni i due elementi inseriti dall'utente.
+3- Il sistema effettui la divisione tra numeri complessi. *DA FINIRE*
+4- Lo Stack inserisca la risultante come ultimo elemento nello Stack delle operazioni.
+
+## Postcondizioni
+
+L'ultimo elemento dello Stack delle operzioni deve essere la risultante dell'operazione 'moltiplicazione' effettuata.
+
+## Eccezioni
+
+# UC-105 - Inversione del Segno
+
+## Descrizione:
+
+Indica l'operazione di inversione del segno di un elemento inserito dall'utente nello Stack delle operazioni.
+
+## Precondizione:
+
+L'utente deve aver inserito l'elemento seguito dall'operatore per l'inversione del segno '+/-'.
+
+## Sequenza degli eventi
+
+1. L'utente inserisca l'elemento chiedendo al sistema di effettuare l'inversione del segno.
+2. Il sistema prelevi dallo Stack delle operazioni l'elemento su cui si deve effettuare l'inversione del segno.
+3. Il sistema effettui l'inversione del segno moltiplicando per (-1) la parte reale dell'elemento inserito dall'utente.//oppure eliminare la parte della moltiplicazione lasciando fare tutto al sistema
+4. Lo Stack inserisca la risultante come ultimo elemento nello Stack delle operazioni.
+
+## Postcondizione:
+
+L'ultimo elemento dello Stack delle operazioni deve essere la risultante dell'operazione 'inversione del segno' effettuata.
+
+## Eccezioni
+
+# UC-106 - Radice quadrata
+
+## Descrizione:
+
+Indica l'operazione di radice quadrata sull'elemento inserito dall'utente nello Stack delle operazioni.
+
+## Precondizione:
+
+L'utente deve aver inserito un elemento nello Stack delle operazioni seguito dall'operatore della radice quadrata '√'.
+
+## Sequenza degli eventi
+
+1. L'utente inserisca l'elemento chiedendo al sistema di effettuare l'operazione di radice quadrata.
+2. Il sistema prelevi dallo Stack delle operazioni l'elemento su cui si deve effettuare la radice quadrata.
+3. Il sistema effettui la radice quadrata dell'elemento.
+4. Lo Stack inserisca la risultante come ultimo elemento nello Stack delle operazioni.
+
+## Postcondizione:
+
+L'ultimo elemento dello Stack delle operazioni deve essere la risultante dell'operazione 'radice quadrata' effettuata.
+
+## Eccezioni:
 
 ---
+---
+# UC-200 - Stack manipulation
+
+## Descrizione
+
+Si descrive come deve comportarsi lo stack implementato per realizzare il funzionamento della calcolatrice.
+
+## Precondizione
+
+Deve essere stato inserito almeno un numero all'interno dello stack.
+
+## Sequenza degli eventi
+
+1. Si richiede una delle possibili operazioni sullo stack;
+2. Viene modificato lo stack secondo la funzione richiesta.
+
+## Postcondizione
+
+Lo stack viene modificato secondo quanto previsto dalla funzione richiesta.
+
+## Eccezioni
+
+1. Potrebbe accadere la condizione di stack vuoto, con conseguente lancio dell'eccezione `EmptyStackException`.
+
+***
+
+# UC-201a - Drop last element
+
+## Descrizione
+
+Descrive cosa comporta l'operazione `drop` dello stack.
+
+## Precondizione
+
+La calcolatrice deve essere avviata.
+
+## Sequenza degli eventi
+
+1. L'utente richiede la funzione `drop`;
+2. L'ultimo elemento dello stack viene eliminato.
+	- Se nessun elemento è presente, lo stack resta invariato.
+
+## Postcondizione
+
+L'ultima posizione contenente un valore viene individuata dall'indice $k-1$, con $k$ indice della posizione dell'elemento appena cancellato. La posizione di indice $k$ viene inizializzata a `null`.
+
+## Eccezioni
+
+Non sono previste eccezioni.
+
+*** 
+
+# UC-201b - Clear stack
+
+## Descrizione
+
+Descrive cosa comporta l'operazione `clear` dello stack.
+
+## Precondizione
+
+Deve essere stato raccolto un input
+
+## Sequenza degli eventi
+
+## Postcondizione
+
+## Eccezioni
+
+
+*** 
+
+# UC-201c - Exchange last two elements
+
+## Descrizione
+
+Descrive cosa comporta l'operazione `swap` dello stack.
+
+## Precondizione
+
+Devono essere stati inseriti almeno due elementi nello stack.
+
+## Sequenza degli eventi
+
+1. L'utente richiede l'operazione `swap`;
+2. Gli ultimi due elementi (posti "in cima" allo stack) vengono scambiati di posizione.
+
+## Postcondizione
+
+In posizione $k$, cioè quella dell'elemento più in cima allo stack, verrà riportato il valore presente in posizione $k-1$; in posizione $k-1$ verrà invece inserito l'elemento precedentemente in posizione $k$.
+
+## Eccezioni
+
+1. Potrebbe accadere la condizione di insufficiente quantità di elementi, con conseguente lancio dell'eccezione `NotEnoughItemsException`.
+
+***
+
+# - Duplicate last element
+`dup`
+
+***
+
+# - Copy second last on top
+`over`
+
+---
+---
+
+# UC-301 - >x
+
+## Descrizione
+
+Indica l'operazione di salvataggio di un elemento inserito nello Stack in una variabile.
+
+## Precondizione
+
+L'utente deve aver inserito un elemento su cui vuole effettuare un'operazione sulle variabili.
+
+## Sequenza Ordinata
+
+1. L'utente inserisce un elemento su cui vuole operare seguito dall' operatore '>' e dalla variabile in cui vuole inserire il valore.
+2. Il sistema preleva dallo Stack delle operazioni l'elemento e lo inserisce nella variabile utilizzata dall'utente.
+
+## Postcondizione
+
+La variabile inserita dall'utente contiene l'ultimo elemento inserito nello Stack delle operazioni.
+
+##Eccezioni
+
+variabile vuota//full stack
+
+# UC-302 - <x
+
+## Descrizione
+
+Indica l'inserimento del valore contenuto in una variabile nello Stack delle operazioni.
+
+## Precondizione
+
+L'utente deve aver inserito un elemento in una variabile seguito dall'operatore '<'
+
+## Sequenza Ordinata
+
+1. L'utente inserisce un elemento in una variabile.
+2. Il sistema preleva l'elemento dalla variabile e lo inserisce nello Stack delle operazioni.
+
+## Postcondizione
+
+L'ultimo elemento dello Stack delle operazioni é uguale all'elemento contenuto nella variabile.
+
+## Eccezione
+
+variabile vuota
+
+# UC-303 - +x
+
+## Descrizione
+
+Indica il prelevamento dallo Stack delle operazioni dell'ultimo elemento inserito e della sua somma con l'elemento contenuto nella variabile dall'utente digitata.
+
+## Precondizione
+
+L'utente deve aver inserito nella variabile di riferimento un valore da sommare all'ultimo elemento inserito nello Stack delle operazioni.
+
+## Sequenza Ordinata
+
+1. L'utente inserisce un elemento nello Stack delle operazioni.
+2. L'utente chiede al sistema di effettuare la somma dell'elemento dello Stack con l'elemento nella variabile.
+3. Il sistema effettua la somma
+4. Il sistema inserisce la risulante 'somma' effettuata nella variabile dall'utente inserita.
+
+## Postcondizione
+
+La variabile inserita dall'utente contiene la somma tra il vecchio contenuto della stessa variabile e l'ultimo elemento dello Stack.
+
+## Eccezioni
+
+Non abbastanza argomenti
+variabile vuota (verificare se viene effettuata somma con 0)
+
+# UC-304 - -x
+
+## Descrizione
+
+Indica il prelevamento dallo Stack delle operazioni dell'ultimo elemento inserito e della sua sottrazione con l'elemento contenuto nella variabile dall'utente digitata.
+
+## Precondizione
+
+L'utente deve aver inserito nella variabile di riferimento un valore da sottrarre all'ultimo elemento inserito nello Stack delle operazioni.
+
+## Sequenza Ordinata
+
+1. L'utente inserisce un elemento nello Stack delle operazioni.
+2. L'utente chiede al sistema di effettuare la sottrazione dell'elemento dello Stack con l'elemento nella variabile.
+3. Il sistema effettua la sottrazione
+4. Il sistema inserisce la risulante 'sottrazione' effettuata nella variabile dall'utente inserita.
+
+## Postcondizione
+
+La variabile inserita dall'utente contiene la sottrazione tra il vecchio contenuto della stessa variabile e l'ultimo elemento dello Stack.
+
+## Eccezioni
+
+Non abbastanza argomenti
+variabile vuota (verificare se viene effettuata somma con 0)
