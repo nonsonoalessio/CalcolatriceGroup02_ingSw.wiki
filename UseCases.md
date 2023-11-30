@@ -1,15 +1,3 @@
-%%
-Template: 
-# UC-xxx - Title
-## Descrizione
-## Precondizione
-
-## Sequenza degli eventi
-## Postcondizione
-## Eccezione
-%%
-
-
 # UC-000a - Interaction with GUI
 
 ## Descrizione
@@ -70,7 +58,7 @@ Lo use case descrive come deve comportarsi il sistema quando si deve prendere in
 
 ## Precondizione
 
-L'app deve essere avviata e in esecuzione.
+L'app deve essere in esecuzione.
 
 ## Sequenza degli eventi
 
@@ -141,145 +129,166 @@ Non sono previste eccezioni.
 ---
 ---
 
-# UC-101 - Somma: 
+# UC-101a - Somma
 
-## Descrzione:
+## Descrzione
 
-Indica la somma tra due elementi inseriti dall'utente nello Stack delle operazioni
+Descrive come il sistema deve effettuare la somma tra due elementi.
 
-## Precondizione:
+## Precondizione
 
-L'utente deve aver inserito due numeri seguiti dall'operatore della somma '+'
-
-## Sequenza degli eventi:
-1. L'utente inserisca i due elementi chiedendo al sistema di effettuare la somma.
-2. Si prelevi dallo stack delle operazioni i due elementi inseriti dall'utente.
-3. Il sistema effettui la somma tra numeri complessi, sommando quindi le parti reali e le unitá immaginarie.
-4. Lo Stack inserisca la risultante somma come ultimo elemento nello Stack delle operazioni.
-
-## Postcondizioni
-
-L'ultimo elemento dello Stack delle operazioni deve essere la risultante dell'operazione 'somma' effettuata
-
-## Eccezioni
-
-
-
-# UC-102 - Sottrazione:
-
-## Descrzione:
-
-Indica la sottrazione tra due elementi inseriti dall'utente nello stack delle operazioni.
-
-## Precondizione:
-
-L'utente deve aver inserito due numeri seguiti dall'operatore della sottrazione '-'
-
-## Sequenza degli eventi:
-
-1. L'utente inserisca i due elementi chiedendo al sistema di effettuare la sottrazione
-2. Si prelevi dallo stack delle operazioni i due elementi inseriti dall'utente.
-3- Il sistema effettui la sottrazione tra numeri complessi, sottraendo quindi le parti reali con le parti immaginarie.
-4- Lo Stack inserisca la risultante come ultimo elemento nello Stack delle operazioni.
-
-## Postcondizioni
-
-L'ultimo elemento dello Stack delle operazioni deve essere la risultante dell'operazione 'sottrazione' effettuata
-
-## Eccezioni
-
-
-# UC-103 - Moltiplicazione:
-
-##Descrizione:
-
-Indica la moltiplicazione tra due elementi inseriti dall'utente nello stack delle operazioni.
-
-## Precondizione: 
-
-L'utente deve aver inserito due numeri seguiti dall'operatore della moltiplicazione 'x'.
-
-## Sequenza degli eventi:
-
-1. L'utente inserisca i due elementi chiedendo al sistema di effettuare la moltiplicazione.
-2. Si prelevi dallo stack delle operazioni i due elementi inseriti dall'utente.
-3- Il sistema effettui la moltiplicazione tra numeri complessi. *DA FINIRE*
-4- Lo Stack inserisca la risultante come ultimo elemento nello Stack delle operazioni.
-
-## Postcondizioni
-
-L'ultimo elemento dello Stack delle operzioni deve essere la risultante dell'operazione 'moltiplicazione' effettuata.
-
-## Eccezioni
-
-# UC-104 - Divisione
-
-## Descrizione:
-
-Indica la divisione tra due elementi inseriti dall'utente nello stack delle operazioni.
-
-## Precondizione: 
-
-L'utente deve aver inserito due numeri seguiti dall'operatore della divisione '/'.
-
-## Sequenza degli eventi:
-
-1. L'utente inserisca i due elementi chiedendo al sistema di effettuare la divisione.
-2. Si prelevi dallo stack delle operazioni i due elementi inseriti dall'utente.
-3- Il sistema effettui la divisione tra numeri complessi. *DA FINIRE*
-4- Lo Stack inserisca la risultante come ultimo elemento nello Stack delle operazioni.
-
-## Postcondizioni
-
-L'ultimo elemento dello Stack delle operzioni deve essere la risultante dell'operazione 'moltiplicazione' effettuata.
-
-## Eccezioni
-
-# UC-105 - Inversione del Segno
-
-## Descrizione:
-
-Indica l'operazione di inversione del segno di un elemento inserito dall'utente nello Stack delle operazioni.
-
-## Precondizione:
-
-L'utente deve aver inserito l'elemento seguito dall'operatore per l'inversione del segno '+/-'.
+Devono essere presenti almeno due elementi nello stack.
 
 ## Sequenza degli eventi
 
-1. L'utente inserisca l'elemento chiedendo al sistema di effettuare l'inversione del segno.
-2. Il sistema prelevi dallo Stack delle operazioni l'elemento su cui si deve effettuare l'inversione del segno.
-3. Il sistema effettui l'inversione del segno moltiplicando per (-1) la parte reale dell'elemento inserito dall'utente.//oppure eliminare la parte della moltiplicazione lasciando fare tutto al sistema
-4. Lo Stack inserisca la risultante come ultimo elemento nello Stack delle operazioni.
+1. L'utente richiede l'operazione di somma;
+2. Il sistema effettua l'operazione di pop degli ultimi due elementi dello stack;
+3. Il sistema effettui la somma tra i due numeri come sottrazione di due numeri complessi;
+4. Il sistema effettua il push nello stack il risultato.
 
-## Postcondizione:
+## Postcondizioni
 
-L'ultimo elemento dello Stack delle operazioni deve essere la risultante dell'operazione 'inversione del segno' effettuata.
+L'ultimo elemento dello stack delle operazioni deve essere il risultato dell'operazione somma effettuata.
 
 ## Eccezioni
 
-# UC-106 - Radice quadrata
+1. Potrebbero non esserci elementi a sufficienza per effettuare la somma, con conseguente lancio dell'eccezione `NotEnoughItemsException`.
 
-## Descrizione:
+***
 
-Indica l'operazione di radice quadrata sull'elemento inserito dall'utente nello Stack delle operazioni.
+# UC-101b - Sottrazione
 
-## Precondizione:
+## Descrzione
 
-L'utente deve aver inserito un elemento nello Stack delle operazioni seguito dall'operatore della radice quadrata '√'.
+Descrive come il sistema deve effettuare la sottrazione tra due elementi.
+
+## Precondizione
+
+Devono essere presenti almeno due elementi nello stack.
+
+## Sequenza degli eventi:
+
+1. L'utente richiede l'operazione di sottrazione;
+2. Il sistema effettua l'operazione di pop degli ultimi due elementi dello stack;
+3. Il sistema effettui la sottrazione tra i due elementi come sottrazione di due numeri complessi;
+4. Il sistema effettua il push del risultato nello stack.
+
+## Postcondizioni
+
+L'ultimo elemento dello stack delle operazioni deve essere il risultato dell'operazione sottrazione effettuata.
+
+## Eccezioni
+
+1. Potrebbero non esserci elementi a sufficienza per effettuare la somma, con conseguente lancio dell'eccezione `NotEnoughItemsException`.
+
+***
+
+# UC-101c - Moltiplicazione
+
+## Descrzione
+
+Descrive come il sistema deve effettuare la moltiplicazione tra due elementi.
+
+## Precondizione
+
+Devono essere presenti almeno due elementi nello stack.
+
+## Sequenza degli eventi:
+
+1. L'utente richiede l'operazione di moltiplicazione;
+2. Il sistema effettua l'operazione di pop degli ultimi due elementi dello stack;
+3. Il sistema effettui la moltiplicazione tra i due elementi come moltiplicazione di due numeri complessi;
+4. Il sistema effettua il push del risultato nello stack.
+
+## Postcondizioni
+
+L'ultimo elemento dello stack delle operazioni deve essere il risultato dell'operazione moltiplicazione effettuata.
+
+## Eccezioni
+
+1. Potrebbero non esserci elementi a sufficienza per effettuare la somma, con conseguente lancio dell'eccezione `NotEnoughItemsException`.
+
+***
+
+# UC-101d - Divisione
+
+## Descrzione
+
+Descrive come il sistema deve effettuare la divisione tra due elementi.
+
+## Precondizione
+
+Devono essere presenti almeno due elementi nello stack.
+
+## Sequenza degli eventi:
+
+1. L'utente richiede l'operazione di divisione;
+2. Il sistema effettua l'operazione di pop degli ultimi due elementi dello stack;
+3. Il sistema effettui la divisione tra i due elementi come divisione di due numeri complessi;
+4. Il sistema effettua il push del risultato nello stack.
+
+## Postcondizioni
+
+L'ultimo elemento dello stack delle operazioni deve essere il risultato dell'operazione divisione effettuata.
+
+## Eccezioni
+
+1. Potrebbero non esserci elementi a sufficienza per effettuare la somma, con conseguente lancio dell'eccezione `NotEnoughItemsException`.
+2. Potrebbe avvenire una divisione per zero (il risultato non sarebbe definito), con conseguente lancio dell'eccezione `ArithmeticException`.
+
+***
+
+# UC-102a - Inversione del Segno
+
+## Descrizione
+
+Descrive come il sistema deve comportarsi per realizzare l'operazione di inversione del segno di un elemento.
+
+## Precondizione
+
+Deve esserci almeno un elemento nello stack.
 
 ## Sequenza degli eventi
 
-1. L'utente inserisca l'elemento chiedendo al sistema di effettuare l'operazione di radice quadrata.
-2. Il sistema prelevi dallo Stack delle operazioni l'elemento su cui si deve effettuare la radice quadrata.
-3. Il sistema effettui la radice quadrata dell'elemento.
-4. Lo Stack inserisca la risultante come ultimo elemento nello Stack delle operazioni.
+1. L'utente richiede l'operazione di inversione del segno;
+2. Il sistema prelevi dallo stack delle operazioni l'elemento più in cima;
+3. Il sistema effettui l'operazione di inversione inversione del segno di un numero complesso;
+4. Il sistema effettua il push del risultato nello stack.
 
-## Postcondizione:
+## Postcondizione
 
-L'ultimo elemento dello Stack delle operazioni deve essere la risultante dell'operazione 'radice quadrata' effettuata.
+L'ultimo elemento dello stack deve essere il risultato dell'operazione inversione del segno effettuata.
+
+## Eccezioni
+
+1. Potrebbe verificarsi la condizione di stack vuoto, con conseguente lancio dell'eccezione `EmptyStackExcpetion`.
+
+***
+
+# UC-102b - Radice quadrata
+
+## Descrizione
+
+Descrive come il sistema deve realizzare l'operazione di radice quadrata di un elemento.
+
+## Precondizione
+
+L'utente deve aver inserito almeno un elemento nello stack.
+
+## Sequenza degli eventi
+
+1. L'utente richiede l'operazione di radice quadrata;
+2. Il sistema prelevi dallo stack delle operazioni l'elemento più in cima;
+3. Il sistema effettui l'operazione di radice quadrata di un numero complesso;
+4. Il sistema effettua il push del risultato nello stack.
+
+## Postcondizione
+
+L'ultimo elemento dello stack delle operazioni deve essere il risultato dell'operazione radice quadrata effettuata.
 
 ## Eccezioni:
+
+1. Potrebbe verificarsi la condizione di stack vuoto, con conseguente lancio dell'eccezione `EmptyStackExcpetion`.
 
 ---
 ---
@@ -287,7 +296,7 @@ L'ultimo elemento dello Stack delle operazioni deve essere la risultante dell'op
 
 ## Descrizione
 
-Si descrive come deve comportarsi lo stack implementato per realizzare il funzionamento della calcolatrice.
+Si descrive come deve comportarsi lo stack implementato per realizzare il funzionamento della calcolatrice all'utilizzo delle funzioni di manipolazione dello stesso.
 
 ## Precondizione
 
@@ -304,7 +313,7 @@ Lo stack viene modificato secondo quanto previsto dalla funzione richiesta.
 
 ## Eccezioni
 
-1. Potrebbe accadere la condizione di stack vuoto, con conseguente lancio dell'eccezione `EmptyStackException`.
+1. Potrebbe accadere la condizione di stack vuoto, con conseguente lancio dell'eccezione `EmptystackException`.
 
 ***
 
@@ -312,7 +321,7 @@ Lo stack viene modificato secondo quanto previsto dalla funzione richiesta.
 
 ## Descrizione
 
-Descrive cosa comporta l'operazione `drop` dello stack.
+Definisce il comportamento del sistema alla richiesta dell'operazione `drop` dello stack.
 
 ## Precondizione
 
@@ -338,18 +347,24 @@ Non sono previste eccezioni.
 
 ## Descrizione
 
-Descrive cosa comporta l'operazione `clear` dello stack.
+Definisce il comportamento del sistema alla richiesta dell'operazione `clear` dello stack.
 
 ## Precondizione
 
-Deve essere stato raccolto un input
+L'app deve essere in esecuzione.
 
 ## Sequenza degli eventi
 
+1. L'utente richiede la funzione `clear`;
+2. L'indice che indica la cima dello stack è posto a 0;
+3. Tutte le posizioni dello stack sono inizializzate a `null`.
 ## Postcondizione
+
+Lo stack è vuoto: il primo input successivo all'esecuzione della funzione `clear` avverrà in posizione con indice 0, mentre i singoli elementi dello stack sono inizializzati a `null`.
 
 ## Eccezioni
 
+Non sono previste eccezioni; se anche lo stack fosse vuoto all'esecuzione della funzione, svuotare uno stack già vuoto darebbe come risultato lo stack stesso - non apportando, di fatto, nessuna modifica.
 
 *** 
 
@@ -357,7 +372,7 @@ Deve essere stato raccolto un input
 
 ## Descrizione
 
-Descrive cosa comporta l'operazione `swap` dello stack.
+Definisce il comportamento del sistema alla richiesta dell'operazione `swap` dello stack.
 
 ## Precondizione
 
@@ -378,111 +393,152 @@ In posizione $k$, cioè quella dell'elemento più in cima allo stack, verrà rip
 
 ***
 
-# - Duplicate last element
-`dup`
+# UC201d - Duplicate last element
+
+## Descrizione
+
+Definisce il comportamento del sistema alla richiesta dell'operazione `dup` dello stack.
+
+## Precondizione
+
+L'app deve essere in esecuzione.
+
+## Sequenza degli eventi
+
+1. L'utente richiede l'operazione `dup`;
+2. Viene copiato l'ultimo elemento dello stack (il cui indice è $k$) in posizione $k+1$.
+
+## Postcondizione
+
+L'ultimo elemento dello stack è una copia dell'attuale penultimo elemento.
+
+## Eccezioni
+
+2. Potrebbe verificarsi una condizione di stack vuoto, con conseguente lancio dell'eccezione `EmptyStackException`.
 
 ***
 
-# - Copy second last on top
-`over`
+# UC201e - Copy second last on top
+
+## Descrizione
+
+Definisce il comportamento del sistema alla richiesta dell'operazione `over` dello stack.
+
+## Precondizione
+
+L'app deve essere in esecuzione.
+
+## Sequenza degli eventi
+
+1. L'utente richiede l'operazione `over`;
+2. Viene copiato il penultimo elemento dello stack (il cui indice è $k - 1$) in posizione $k+1$.
+
+## Postcondizione
+
+L'ultimo elemento dello stack è una copia dell'attuale terzultimo elemento.
+
+## Eccezioni
+
+2. Potrebbe verificarsi una condizione di stack vuoto, con conseguente lancio dell'eccezione `EmptyStackException`.
 
 ---
 ---
 
-# UC-301 - >x
+# UC-301a - `>x`
 
 ## Descrizione
 
-Indica l'operazione di salvataggio di un elemento inserito nello Stack in una variabile.
+Descrive come deve avvenire il salvataggio dell'ultimo elemento dello stack in una variabile.
 
 ## Precondizione
 
-L'utente deve aver inserito un elemento su cui vuole effettuare un'operazione sulle variabili.
+Deve esserci almeno un elemento nello stack.
 
 ## Sequenza Ordinata
 
-1. L'utente inserisce un elemento su cui vuole operare seguito dall' operatore '>' e dalla variabile in cui vuole inserire il valore.
-2. Il sistema preleva dallo Stack delle operazioni l'elemento e lo inserisce nella variabile utilizzata dall'utente.
+1. L'utente richiede l'operazione di salvataggio in una variabile;
+2. Il sistema effettua l'operazione di pop/top dallo stack dell'ultimo elemento;
+3. viene effettuato lo inserisce nella variabile utilizzata dall'utente.
 
 ## Postcondizione
 
-La variabile inserita dall'utente contiene l'ultimo elemento inserito nello Stack delle operazioni.
+La variabile inserita dall'utente contiene l'ultimo elemento inserito nello stack delle operazioni.
 
-##Eccezioni
+## Eccezioni
 
-variabile vuota//full stack
+1. Potrebbe accadere la condizione di stack vuoto, con conseguente lancio dell'eccezione `EmptystackException`.
 
-# UC-302 - <x
+***
+
+# UC-301b - `<x`
 
 ## Descrizione
 
-Indica l'inserimento del valore contenuto in una variabile nello Stack delle operazioni.
+Descrive come deve avvenire l'immissione nello stack del valore contenuto in una variabile.
 
 ## Precondizione
 
-L'utente deve aver inserito un elemento in una variabile seguito dall'operatore '<'
+L'utente deve aver valorizzato una variabile.
 
 ## Sequenza Ordinata
 
-1. L'utente inserisce un elemento in una variabile.
-2. Il sistema preleva l'elemento dalla variabile e lo inserisce nello Stack delle operazioni.
+1. L'utente richiede l'operazione di push nello stack del valore di una variabile;
+2. Viene eseguita l'operazione di push del valore contenuto nella variabile nello stack.
 
 ## Postcondizione
 
-L'ultimo elemento dello Stack delle operazioni é uguale all'elemento contenuto nella variabile.
+L'ultimo elemento dello stack corrisponde al valore nella variabile.
 
 ## Eccezione
 
-variabile vuota
+1. Potrebbe verificarsi la condizione per la quale la variabile non è valorizzata, **unicamente nella versione con l'interfaccia da riga di comando**. In tal caso, si lancia l'eccezione `NullVariableExcpetion`, mentre da interfaccia grafica non si renda possibile l'utilizzo di tale variabile (il bottone della variabile deve essere non cliccabile).
 
-# UC-303 - +x
-
-## Descrizione
-
-Indica il prelevamento dallo Stack delle operazioni dell'ultimo elemento inserito e della sua somma con l'elemento contenuto nella variabile dall'utente digitata.
-
-## Precondizione
-
-L'utente deve aver inserito nella variabile di riferimento un valore da sommare all'ultimo elemento inserito nello Stack delle operazioni.
-
-## Sequenza Ordinata
-
-1. L'utente inserisce un elemento nello Stack delle operazioni.
-2. L'utente chiede al sistema di effettuare la somma dell'elemento dello Stack con l'elemento nella variabile.
-3. Il sistema effettua la somma
-4. Il sistema inserisce la risulante 'somma' effettuata nella variabile dall'utente inserita.
-
-## Postcondizione
-
-La variabile inserita dall'utente contiene la somma tra il vecchio contenuto della stessa variabile e l'ultimo elemento dello Stack.
-
-## Eccezioni
-
-Non abbastanza argomenti
-variabile vuota (verificare se viene effettuata somma con 0)
-
-# UC-304 - -x
+# UC-301c - `+x`
 
 ## Descrizione
 
-Indica il prelevamento dallo Stack delle operazioni dell'ultimo elemento inserito e della sua sottrazione con l'elemento contenuto nella variabile dall'utente digitata.
+Descrive come il sistema deve effettuare l'operazione di somma in variabile del valore della variabile stessa con l'ultimo elemento dello stack.
 
 ## Precondizione
 
-L'utente deve aver inserito nella variabile di riferimento un valore da sottrarre all'ultimo elemento inserito nello Stack delle operazioni.
+Lo stack deve contenere almeno un elemento.
 
 ## Sequenza Ordinata
 
-1. L'utente inserisce un elemento nello Stack delle operazioni.
-2. L'utente chiede al sistema di effettuare la sottrazione dell'elemento dello Stack con l'elemento nella variabile.
-3. Il sistema effettua la sottrazione
-4. Il sistema inserisce la risulante 'sottrazione' effettuata nella variabile dall'utente inserita.
+1. L'utente richiede l'operazione di somma in variabile;
+2. Il sistema effettua l'operazione di pop/top dallo stack;
+3. Viene richiesta l'operazione di somma, utilizzando il valore della variabile e l'ultimo elemento dello stack da operandi;
+4. Il risultato è salvato nella variabile su cui è richiesta la somma.
 
 ## Postcondizione
 
-La variabile inserita dall'utente contiene la sottrazione tra il vecchio contenuto della stessa variabile e l'ultimo elemento dello Stack.
+La variabile su cui si richiede la somma contiene il risultato della somma tra il vecchio contenuto e l'ultimo elemento dello stack.
+## Eccezioni
+
+1. Potrebbe accadere la condizione di stack vuoto, con conseguente lancio dell'eccezione `EmptystackException`.
+
+***
+
+# UC-301d - `-x`
+
+## Descrizione
+Descrive come il sistema deve effettuare l'operazione di sottrazione in variabile del valore della variabile stessa con l'ultimo elemento dello stack.
+
+## Precondizione
+
+Lo stack deve contenere almeno un elemento.
+
+## Sequenza Ordinata
+
+1. L'utente richiede l'operazione di sottrazione in variabile;
+2. Il sistema effettua l'operazione di pop/top dallo stack;
+3. Viene richiesta l'operazione di sottrazione, utilizzando il valore della variabile e l'ultimo elemento dello stack da operandi;
+4. Il risultato è salvato nella variabile su cui è richiesta la somma.
+
+## Postcondizione
+
+La variabile su cui si richiede la sottrazione contiene il risultato della sottrazione tra il vecchio contenuto e l'ultimo elemento dello stack.
 
 ## Eccezioni
 
-Non abbastanza argomenti
-variabile vuota (verificare se viene effettuata somma con 0)
+1. Potrebbe accadere la condizione di stack vuoto, con conseguente lancio dell'eccezione `EmptystackException`.
