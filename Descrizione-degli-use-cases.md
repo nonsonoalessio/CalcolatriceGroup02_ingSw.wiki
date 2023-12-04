@@ -160,7 +160,8 @@ Devono essere presenti almeno due elementi nello stack.
 
 1. L'utente richiede l'operazione di moltiplicazione;
 2. Il sistema effettua l'operazione di pop degli ultimi due elementi dello stack;
-3. Il sistema riconosce tre casi distinti:
+3. Il sistema riconosce tre casi distinti:  
+
 >1.1 Il sistema preleva due numeri reali o due unitá immaginarie:  
 
 >1.2 Il sistema effettua il prodotto tra i due numeri come somma di due numeri reali;
