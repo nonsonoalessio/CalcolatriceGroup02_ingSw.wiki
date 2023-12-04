@@ -200,7 +200,7 @@ Devono essere presenti almeno due elementi nello stack.
 
 1. L'utente richiede l'operazione di divisione;
 2. Il sistema effettua l'operazione di pop degli ultimi due elementi dello stack;
-3. Il sistema effettui la divisione tra i due elementi come divisione di due numeri complessi;
+3. Il sistema effettui la divisione tra i due elementi come divisione di due numeri complessi, piú precisamente viene moltiplicato il numeratore ed il denominatore per il coniugato del denominatore.
 4. Il sistema effettua il push del risultato nello stack.
 
 ## Postcondizioni
