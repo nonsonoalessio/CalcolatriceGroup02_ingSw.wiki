@@ -200,7 +200,11 @@ Devono essere presenti almeno due elementi nello stack.
 
 1. L'utente richiede l'operazione di divisione;
 2. Il sistema effettua l'operazione di pop degli ultimi due elementi dello stack;
->3. Il sistema effettui la divisione tra i due elementi come divisione di due numeri complessi, piú precisamente viene moltiplicato il numeratore ed il denominatore per il coniugato del denominatore.
+3. Il sistema effettui la divisione tra i due elementi come divisione di due numeri complessi, Tenendo conto della seguente formula:
+     >3.1 Primo Numero: _Parte Reale = $a$ , Parte Immaginaria = $b$ .\
+     >3.2 Secondo Numero: _Parte Reale = c , Parte Immaginaria = $d$.   
+     >3.3 Divisore: $(c * c + d * d)$.  
+     >3.4 Risultato : Parte Reale : $\frac{(a * c + b * d)}{divisore}$  , Parte Immaginaria: $\frac{(b * c - a * d)}{divisore}$ . 
 4. Il sistema effettua il push del risultato nello stack.
 
 ## Postcondizioni
@@ -255,8 +259,8 @@ L'utente deve aver inserito almeno un elemento nello stack.
 
 1. L'utente richiede l'operazione di radice quadrata;
 2. Il sistema prelevi dallo stack delle operazioni l'elemento più in cima;
-3. Il sistema effettui l'operazione di radice quadrata di un numero complesso;
-> 1. Si determina il modulo $\ro$ del numero complesso;
+3. Il sistema effettui l'operazione di radice quadrata di un numero complesso , considerando la formula di De Moivre:
+> 1. Si determina il modulo $\rho$ del numero complesso : $\sqrt{({Parte Reale}^2 + {Parte Immaginaria}^2)}$
 > 2. Si determina l'angolo $\theta$, argomento del numero complesso;
 > 3. Ci si ricavi le due radici con la formula: $\sqrt{z} = \sqrt{\ro} \left[\cos \left (\frac{2 \pi k}{2} \right) + i \sin \left(\frac{2 \pi k}{2} \right)) \right]$, con $k = [0, 1]$
 > 4. Si ricavi la forma cartesiana di ciascuna radice.
