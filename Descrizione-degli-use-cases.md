@@ -100,10 +100,10 @@ Devono essere presenti almeno due elementi nello stack.
 
 1. L'utente richiede l'operazione di somma;
 2. Il sistema effettua l'operazione di pop degli ultimi due elementi dello stack;
-3. Il sistema effettui la somma tra i due numeri come sottrazione di due numeri complessi;
-  1. Si sommano le parti reali di entrambi gli operandi;
-  2. Si sommano le parti immaginarie di entrambi gli operandi;
-  3. Il risultato avrà parte reale pari alla somma delle due parti reali, parte immaginaria pari alla somma delle due parti immaginarie.
+3. Il sistema effettui la somma tra i due numeri come somma di due numeri complessi;
+> 1. Si sommano le parti reali di entrambi gli operandi;
+> 2. Si sommano le parti immaginarie di entrambi gli operandi;
+> 3. Il risultato avrà parte reale pari alla somma delle due parti reali, parte immaginaria pari alla somma delle due parti immaginarie.
 4. Il sistema effettua il push nello stack il risultato.
 
 ## Postcondizioni
@@ -131,9 +131,9 @@ Devono essere presenti almeno due elementi nello stack.
 1. L'utente richiede l'operazione di sottrazione;
 2. Il sistema effettua l'operazione di pop degli ultimi due elementi dello stack;
 3. Il sistema effettui la sottrazione tra i due elementi come sottrazione di due numeri complessi;
-  1. Si sottrae, alla parte reale del primo operando, la parte reale del secondo operando;
-  2. Si sottrae, alla parte immaginaria del primo operando, la parte immaginaria del secondo operando;
-  3. Il risultato avrà parte reale pari alla sottrazione tra la parte reale del primo operando e quella del secondo, parte immaginaria pari alla sottrazione tra la parte immaginaria del primo operando e quella del primo.
+> 1. Si sottrae, alla parte reale del primo operando, la parte reale del secondo operando;
+> 2. Si sottrae, alla parte immaginaria del primo operando, la parte immaginaria del secondo operando;
+> 3. Il risultato avrà parte reale pari alla sottrazione tra la parte reale del primo operando e quella del secondo, parte immaginaria pari alla sottrazione tra la parte immaginaria del primo operando e quella del primo.
 4. Il sistema effettua il push del risultato nello stack.
 
 ## Postcondizioni
@@ -243,10 +243,10 @@ L'utente deve aver inserito almeno un elemento nello stack.
 1. L'utente richiede l'operazione di radice quadrata;
 2. Il sistema prelevi dallo stack delle operazioni l'elemento più in cima;
 3. Il sistema effettui l'operazione di radice quadrata di un numero complesso;
-  1. Si determina il modulo $\ro$ del numero complesso;
-  2. Si determina l'angolo $\theta$, argomento del numero complesso;
-  3. Ci si ricavi le due radici con la formula: $\sqrt{z} = \sqrt{\ro} \left[\cos \left (\frac{2 \pi k}{2} \right) + i \sin \left(\frac{2 \pi k}{2} \right)) \right]$, con $k = [0, 1]$
-  4. Si ricavi la forma cartesiana di ciascuna radice.
+> 1. Si determina il modulo $\ro$ del numero complesso;
+> 2. Si determina l'angolo $\theta$, argomento del numero complesso;
+> 3. Ci si ricavi le due radici con la formula: $\sqrt{z} = \sqrt{\ro} \left[\cos \left (\frac{2 \pi k}{2} \right) + i \sin \left(\frac{2 \pi k}{2} \right)) \right]$, con $k = [0, 1]$
+> 4. Si ricavi la forma cartesiana di ciascuna radice.
 4. Il sistema effettua il push del risultato nello stack.
 
 ## Postcondizione
