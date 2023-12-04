@@ -1,6 +1,6 @@
 # Use Case Diagram
 
-!(Use Case Diagram.) [https://github.com/nonsonoalessio/CalcolatriceGroup02_ingSw/blob/main/docs/umlDocs/useCaseDiagram.png]
+![Use Case Diagram.](https://github.com/nonsonoalessio/CalcolatriceGroup02_ingSw/blob/main/docs/umlDocs/useCaseDiagram.png)
 
 ***
 
@@ -27,32 +27,6 @@ L'utente può ora iniziare a dare input al programma.
 ## Eccezioni
 
 Per questo use case non sono previste eccezioni.
-
-***
-
-# UC-000b - Interaction with CLI
-
-## Descrizione
-
-Questo use case prescrive che venga avviata l'interfaccia da riga di comando dell'applicativo, conforme al design illustrato nell'allegato "Mockup_CLI".
-
-## Precondizione
-
-L'applicativo deve essere chiuso.
-
-## Sequenza degli eventi
-
-1. L'utente avvii il programma, da riga di comando, inserendo il flag `cli`.
-
-## Postcondizione
-
-Viene mostrata l'interfaccia da riga di comando del programma, conforme al design illustrato nell'allegato "Mockup_CLI".
-
-L'utente può ora iniziare a dare input al programma.
-
-## Eccezioni
-
-Non sono previste eccezioni.
 
 ***
 
