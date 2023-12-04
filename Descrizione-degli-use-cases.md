@@ -1,3 +1,9 @@
+# Use Case Diagram
+
+!(Use Case Diagram.) [https://github.com/nonsonoalessio/CalcolatriceGroup02_ingSw/blob/main/docs/umlDocs/useCaseDiagram.png]
+
+***
+
 # UC-000a - Interaction with GUI
 
 ## Descrizione
@@ -71,36 +77,13 @@ L'app deve essere in esecuzione.
 	-  `-`, se la parte immaginaria è negativa.
 4. Si inserisca il simbolo dell'unità immaginaria, premendo il simbolo `j`.
 
-### Per interfaccia da riga di comando
-
-1. L'utente inserisca il numero complesso, in notazione cartesiana.
-	1. Se l'utente immette unicamente la parte reale, la parte immaginaria deve essere `0`.
-	2. Se l'utente immette unicamente la parte immaginaria, la parte reale deve essere `0`.
-*Alternativamente*
-1. L'utente inserisca il nome dell'operazione da effettuare
-	- `sum`, per richiedere la somma;
-	- `sub`, per richiedere la sottrazione;
-	- `mol`, per richiedere la moltiplicazione;
-	- `div`, per richiedere la divisione;
-	- `sqrt`, per richiedere la radice quadrata;
-	- `inv`, per richiedere l'inversione del segno;
-	- `dup`, per richiedere la funzione `dup` dello stack;
-	- `drop`, per richiedere l'operazione `drop` dello stack;
-	- `swap`, per richiedere l'operazione `swap` dello stack;
-	- `over`, per richiedere l'operazione `over` dello stack;
-	- `+x`, per richiedere l'operazione di somma della variabile `x` con l'ultimo elemento dello stack;
-	- `-x`, per richiedere l'operazione di sottrazione della variabile `x` variabile con l'ultimo elemento dello stack;
-	- `>x`, per richiedere l'operazione di salvataggio dell'ultimo elemento della variabile `x` nello stack;
-	- `<x`, per richiedere l'operazione di push sullo stack della variabile `x`.
 ## Postcondizione
 
 L'input viene mostrato, mentre viene inserito, a video. Al termine dell'operazione, il numero viene inserito nello stack.
 
 ## Eccezioni
 
-### Per l'interfaccia da riga di comando
-
-1. L'input potrebbe non rappresentare un numero complesso 
+Non sono previste eccezioni.
 
 ***
 
@@ -144,6 +127,9 @@ Devono essere presenti almeno due elementi nello stack.
 1. L'utente richiede l'operazione di somma;
 2. Il sistema effettua l'operazione di pop degli ultimi due elementi dello stack;
 3. Il sistema effettui la somma tra i due numeri come sottrazione di due numeri complessi;
+  1. Si sommano le parti reali di entrambi gli operandi;
+  2. Si sommano le parti immaginarie di entrambi gli operandi;
+  3. Il risultato avrà parte reale pari alla somma delle due parti reali, parte immaginaria pari alla somma delle due parti immaginarie.
 4. Il sistema effettua il push nello stack il risultato.
 
 ## Postcondizioni
@@ -171,6 +157,9 @@ Devono essere presenti almeno due elementi nello stack.
 1. L'utente richiede l'operazione di sottrazione;
 2. Il sistema effettua l'operazione di pop degli ultimi due elementi dello stack;
 3. Il sistema effettui la sottrazione tra i due elementi come sottrazione di due numeri complessi;
+  1. Si sottrae, alla parte reale del primo operando, la parte reale del secondo operando;
+  2. Si sottrae, alla parte immaginaria del primo operando, la parte immaginaria del secondo operando;
+  3. Il risultato avrà parte reale pari alla sottrazione tra la parte reale del primo operando e quella del secondo, parte immaginaria pari alla sottrazione tra la parte immaginaria del primo operando e quella del primo.
 4. Il sistema effettua il push del risultato nello stack.
 
 ## Postcondizioni
@@ -280,6 +269,10 @@ L'utente deve aver inserito almeno un elemento nello stack.
 1. L'utente richiede l'operazione di radice quadrata;
 2. Il sistema prelevi dallo stack delle operazioni l'elemento più in cima;
 3. Il sistema effettui l'operazione di radice quadrata di un numero complesso;
+  1. Si determina il modulo $\ro$ del numero complesso;
+  2. Si determina l'angolo $\theta$, argomento del numero complesso;
+  3. Ci si ricavi le due radici con la formula: $\sqrt{z} = \sqrt{\ro} \left[\cos \left (\frac{2 \pi k}{2} \right) + i \sin \left(\frac{2 \pi k}{2} \right)) \right]$, con $k = [0, 1]$
+  4. Si ricavi la forma cartesiana di ciascuna radice.
 4. Il sistema effettua il push del risultato nello stack.
 
 ## Postcondizione
