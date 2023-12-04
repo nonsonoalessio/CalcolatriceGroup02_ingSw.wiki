@@ -160,7 +160,13 @@ Devono essere presenti almeno due elementi nello stack.
 
 1. L'utente richiede l'operazione di moltiplicazione;
 2. Il sistema effettua l'operazione di pop degli ultimi due elementi dello stack;
-3. Il sistema effettui la moltiplicazione tra i due elementi come moltiplicazione di due numeri complessi;
+3. Il sistema riconosce tre casi distinti:
+>1.1 Il sistema preleva due numeri reali o due unitá immaginarie:
+>1.2 Il sistema effettua il prodotto tra i due numeri come somma di due numeri reali.
+>2.1 Il sistema preleva un numero reale ed un numero complesso:
+>2.2 Il sistema effettua il prodotto tra i due numeri come somma del prodotto, tra la parte reale del primo e la parte reale del secondo, e successivamente la parte reale del primo e l'unitá immaginaria del secondo.
+>3.1 Il sistema preleva due numeri complessi:
+>3.2 Il sistema effettua il prodotto tra numeri complessi applicando la proprietá distributiva della moltiplicazione. Si moltiplicano gli operandi membro a membro,e successivamente si applica la definizione di unitá immaginaria i²=-1.
 4. Il sistema effettua il push del risultato nello stack.
 
 ## Postcondizioni
