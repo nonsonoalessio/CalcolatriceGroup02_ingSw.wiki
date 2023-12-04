@@ -260,11 +260,11 @@ L'utente deve aver inserito almeno un elemento nello stack.
 1. L'utente richiede l'operazione di radice quadrata;
 2. Il sistema prelevi dallo stack delle operazioni l'elemento più in cima;
 3. Il sistema effettui l'operazione di radice quadrata di un numero complesso , considerando la formula di De Moivre:
-> 1. Si determina il modulo $\rho$ del numero complesso : $\sqrt{({Parte Reale}^2 + {Parte Immaginaria}^2)}$
-> 2. Si determina l'angolo $\theta$, argomento del numero complesso;
-> 3. Ci si ricavi le due radici con la formula: $\sqrt{z} = \sqrt{\ro} \left[\cos \left (\frac{2 \pi k}{2} \right) + i \sin \left(\frac{2 \pi k}{2} \right)) \right]$, con $k = [0, 1]$
-> 4. Si ricavi la forma cartesiana di ciascuna radice.
-4. Il sistema effettua il push del risultato nello stack.
+>3.1 Si determina il modulo $\rho$ del numero complesso : $\sqrt{({Parte Reale}^2 + {Parte Immaginaria}^2)}$;  \
+>3.2 Ci si ricavi le due radici con la formula: $\sqrt{z} = {\rho} \left[\cos \left (\frac{2 \pi k}{2} \right) + i \sin \left(\frac{2 \pi k}{2} 
+ >\right)) \right]$, con $k = [0, 1]$  
+4. Si ricavi la forma cartesiana di ciascuna radice.
+5. Il sistema effettua il push del risultato nello stack.
 
 ## Postcondizione
 
