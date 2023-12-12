@@ -201,10 +201,8 @@ Devono essere presenti almeno due elementi nello stack.
 1. L'utente richiede l'operazione di divisione;
 2. Il sistema effettua l'operazione di pop degli ultimi due elementi dello stack;
 3. Il sistema effettui la divisione tra i due elementi come divisione di due numeri complessi, Tenendo conto della seguente formula:
-     >3.1 Primo Numero: _Parte Reale = $a$ , Parte Immaginaria = $b$ .\
-     >3.2 Secondo Numero: _Parte Reale = c , Parte Immaginaria = $d$.   
-     >3.3 Divisore: $(c * c + d * d)$.  
-     >3.4 Risultato : Parte Reale : $\frac{(a * c + b * d)}{divisore}$  , Parte Immaginaria: $\frac{(b * c - a * d)}{divisore}$ . 
+     >3.1 Si moltiplica numeratore e denominatore per il coniugato del denominatore. (Si definisce coniugato la negazione della parte immaginaria del numero complesso). \
+     >3.2 Si moltiplicano i numeratori e denominatori, semplificando la frazione risultante ed eliminando la parte immaginaria dal denominatore (ricordando che i² = -1). \
 4. Il sistema effettua il push del risultato nello stack.
 
 ## Postcondizioni
