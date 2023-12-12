@@ -201,8 +201,8 @@ Devono essere presenti almeno due elementi nello stack.
 1. L'utente richiede l'operazione di divisione;
 2. Il sistema effettua l'operazione di pop degli ultimi due elementi dello stack;
 3. Il sistema effettui la divisione tra i due elementi come divisione di due numeri complessi, Tenendo conto della seguente formula:
-     >3.1 Si moltiplica numeratore e denominatore per il coniugato del denominatore. (Si definisce coniugato la negazione della parte immaginaria del numero complesso). \
-     >3.2 Si moltiplicano i numeratori e denominatori, semplificando la frazione risultante ed eliminando la parte immaginaria dal denominatore (ricordando che i² = -1). \
+     >3.1 Si moltiplica e divide numeratore e denominatore per il coniugato del denominatore. (Si definisce coniugato la negazione della parte immaginaria del numero complesso). \
+     >3.2 Si moltiplicano i numeratori e denominatori, semplificando la frazione risultante ed eliminando la parte immaginaria dal denominatore (ricordando che i² = -1). 
 4. Il sistema effettua il push del risultato nello stack.
 
 ## Postcondizioni
