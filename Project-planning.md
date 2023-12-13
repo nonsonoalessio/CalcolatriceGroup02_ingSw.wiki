@@ -39,3 +39,18 @@ Inoltre, si è considerata come altamente probabile l'evenienza per la quale si 
 La principale risorsa impiegata è il tempo dei componenti del gruppo; non vi è la necessità di allocare ulteriori risorse, quali costi, spazi di lavoro, costi di licenze software etc. (utilizzando piattaforme gratuite e preferendo tecniche di "remote working" quando non vi è la possibilità di incontrarsi di persona).
 
 Il gruppo intende utilizzare le ore residue del corso per portare a termine il progetto, impegnandosi a lavorare anche in orari al di fuori del corso stesso, per non meno di 25 ore settimanali.
+
+---
+
+# Revisione 1: project planning
+
+Durante la realizzazione del progetto, si è reso necessario modificare il planning proposto all'inizio a causa di ritardi nella fase di Analisi dei requisiti e la produzione della documentazione necessaria per avviare lo svolgimento del progetto.
+
+Nello specifico, i cambiamenti adottati sono stati i seguenti:
+- *eliminazione della fase di _Maintenence_*: si preferisce realizzare un applicativo, da subito, correttamente funzionante e privo di bug a scapito di alcuni caratteristiche (su tutte, l'aspetto grafico minimalistico ed essenziale), insistendo maggiormente sulla fase di test di ciascun componente; migliorie agli aspetti a cui viene attribuita secondaria importanza verranno applicate solo nel caso in cui vi sia la possibilità, comunque successivamente ad aver realizzato un applicativo correttamente funzionante e adeguatamente testato;
+- *espansione della fase di _Integration & system testing_*: a causa di una stima eccessivamente ottimistica sul tempo richiesto per realizzare l'interfaccia grafica, in aggiunta alla rimodulazione dei componenti da realizzare, rende necessario e possibile espandere la durata della fase di integrazione dei componenti, dopo aver realizzato l'interfaccia grafica, con una nuova data di scadenza, più realistica, fissata al 15/12/2023, che vedrà termine con il rilascio del file eseguibile; inoltre, anche la fase di system testing viene espansa, con la realizzazione di test manualmente eseguiti sull'interfaccia grafica;
+- *soppressione della produzione per un'interfaccia da riga di comando*: si sceglie di non realizzare detta interfaccia, in modo da concentrare la forza lavoro sull'interfaccia grafica e sul miglioramento dell'affidabilità generale del sistema che si realizza. Tale decisione si rende neccessaria a causa della carenza di tempo e viene avallata da un'interfaccia che risulterebbe, nel complesso, di difficile usabilità per l'_end user_ (in quanto terribilmente _error-prone_, con una inutile complicazione relativamente all'implementazione). Si procede con una revisione della documentazione, eliminando tutti i riferimenti all'interfaccia da riga di comando nella documentazione, con una conseguente revisione della documentazione prodotta.
+
+Si allega il nuovo diagramma di Gantt che adotta le modifiche appena descritte; la risorsa è consultabile anche nella sezione "Projects" del repository.
+
+![Nuovo Diagramma di Gantt.](https://github.com/nonsonoalessio/CalcolatriceGroup02_ingSw/blob/main/docs/projectPlanning/NewGanttsChart.jpg)  
