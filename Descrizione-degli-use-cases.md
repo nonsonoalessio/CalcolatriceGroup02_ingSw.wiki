@@ -101,9 +101,9 @@ Devono essere presenti almeno due elementi nello stack.
 1. L'utente richiede l'operazione di somma;
 2. Il sistema effettua l'operazione di pop degli ultimi due elementi dello stack;
 3. Il sistema effettui la somma tra i due numeri come somma di due numeri complessi;
-> 3.1 Si sommano le parti reali di entrambi gli operandi;
-> 3.2 Si sommano le parti immaginarie di entrambi gli operandi;
-> 3.3 Il risultato avrà parte reale pari alla somma delle due parti reali, parte immaginaria pari alla somma delle due parti immaginarie.
+	3.1 Si sommano le parti reali di entrambi gli operandi;
+	3.2 Si sommano le parti immaginarie di entrambi gli operandi;
+	3.3 Il risultato avrà parte reale pari alla somma delle due parti reali, parte immaginaria pari alla somma delle due parti immaginarie.
 4. Il sistema effettua il push nello stack il risultato.
 
 ## Postcondizioni
