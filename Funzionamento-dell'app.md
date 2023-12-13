@@ -27,7 +27,7 @@ Avendo almeno un elemento sullo stack, si possono eseguire anche operazioni con 
 
 ## Operating with stack
 
-
+Le operazioni di manipolazione dello stack consentono di operare principalmente sugli elementi in cima allo stack, duplicandone l'ultimo, il penultimo, oppure scambiarli; consentono inoltre la pulizia dell'ultimo elemento dello stack, o dello stack nella sua interezza.
 
 # Classi utilizzate
 
