@@ -4,7 +4,7 @@
 2. Analisi dei requisiti: _termine dell'analisi dei requisiti e preparazione dei documenti necessari_;
 3. Preparazione documentazione UML: _termine della documentazione UML (class diagram, use case diagram, sequence diagram...), sotto forma di codice PUML+export immagini_;
 4. Stesura delle classi core: _termine della scrittura delle classi che fungeranno da "libreria" per l'applicazione_;
-5. Implementazione delle interfacce: _termine della scrittura delle classi che serviranno per la realizzazione delle interfacce (CLI + GUI)_;
+5. Implementazione delle interfacce: _termine della scrittura delle classi che serviranno per la realizzazione dell'interfaccia utente_;
 6. Release: _termine delle attività di integration & testing, release di una versione stabile dell'applicativo_.
 
 # Task list
