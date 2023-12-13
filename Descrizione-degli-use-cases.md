@@ -4,6 +4,8 @@
 
 ***
 
+_Nota: se non diversamente specificato, i casi che generano eccezioni sono gestiti rendendo non cliccabili i pulsanti che causerebbero una condizione di errore (dunque, non è reso possibile effettuare l'operazione)._
+
 # UC-000a - Interaction with GUI
 
 ## Descrizione
@@ -101,9 +103,9 @@ Devono essere presenti almeno due elementi nello stack.
 1. L'utente richiede l'operazione di somma;
 2. Il sistema effettua l'operazione di pop degli ultimi due elementi dello stack;
 3. Il sistema effettui la somma tra i due numeri come somma di due numeri complessi;
-	3.1 Si sommano le parti reali di entrambi gli operandi;
-	3.2 Si sommano le parti immaginarie di entrambi gli operandi;
-	3.3 Il risultato avrà parte reale pari alla somma delle due parti reali, parte immaginaria pari alla somma delle due parti immaginarie.
+> 3.1 Si sommano le parti reali di entrambi gli operandi;
+> 3.2 Si sommano le parti immaginarie di entrambi gli operandi;
+> 3.3 Il risultato avrà parte reale pari alla somma delle due parti reali, parte immaginaria pari alla somma delle due parti immaginarie.
 4. Il sistema effettua il push nello stack il risultato.
 
 ## Postcondizioni
@@ -112,7 +114,7 @@ L'ultimo elemento dello stack delle operazioni deve essere il risultato dell'ope
 
 ## Eccezioni
 
-1. Potrebbero non esserci elementi a sufficienza per effettuare la somma, con conseguente lancio dell'eccezione `NotEnoughItemsException`.
+1. Potrebbero non esserci elementi a sufficienza per effettuare la somma.
 
 ***
 
@@ -142,7 +144,7 @@ L'ultimo elemento dello stack delle operazioni deve essere il risultato dell'ope
 
 ## Eccezioni
 
-1. Potrebbero non esserci elementi a sufficienza per effettuare la somma, con conseguente lancio dell'eccezione `NotEnoughItemsException`.
+1. Potrebbero non esserci elementi a sufficienza per effettuare la sottrazione.
 
 ***
 
@@ -160,13 +162,9 @@ Devono essere presenti almeno due elementi nello stack.
 
 1. L'utente richiede l'operazione di moltiplicazione;
 2. Il sistema effettua l'operazione di pop degli ultimi due elementi dello stack;
-3. Il sistema riconosce tre casi distinti:  
-> 3.1 Il sistema preleva due numeri reali :  
-> 3.2 Il sistema effettua il prodotto tra i due numeri come somma di due numeri reali;
-> 3.3 Il sistema preleva un numero reale ed un numero complesso:  
-> 3.4 Il sistema effettua il prodotto tra i due numeri come somma del prodotto, tra la parte reale del primo e la parte reale del secondo, e successivamente la parte reale del primo e l'unitá immaginaria del secondo;  
-> 3.5 Il sistema preleva due numeri complessi:  
-> 3.6 Il sistema effettua il prodotto tra numeri complessi applicando la proprietá distributiva della moltiplicazione. Si moltiplicano gli operandi membro a membro,e successivamente si applica la definizione di unitá immaginaria i²=-1;  
+3. Il sistema effettua la moltiplicazione dei due elementi ($o1 = a + ib$, $o2 = c + id$):  
+> 3.1 La parte reale sarà: $ac - bd$; 
+> 3.2 La parte immaginaria sarà: $ad + bc$; 
 4. Il sistema effettua il push del risultato nello stack.
 
 ## Postcondizioni
@@ -175,7 +173,7 @@ L'ultimo elemento dello stack delle operazioni deve essere il risultato dell'ope
 
 ## Eccezioni
 
-1. Potrebbero non esserci elementi a sufficienza per effettuare la somma, con conseguente lancio dell'eccezione `NotEnoughItemsException`.
+1. Potrebbero non esserci elementi a sufficienza per effettuare la moltiplicazione.
 
 ***
 
@@ -204,7 +202,7 @@ L'ultimo elemento dello stack delle operazioni deve essere il risultato dell'ope
 
 ## Eccezioni
 
-1. Potrebbero non esserci elementi a sufficienza per effettuare la somma, con conseguente lancio dell'eccezione `NotEnoughItemsException`.
+1. Potrebbero non esserci elementi a sufficienza per effettuare la divisione.
 2. Potrebbe avvenire una divisione per zero (il risultato non sarebbe definito), con conseguente lancio dell'eccezione `ArithmeticException`.
 
 ***
@@ -232,7 +230,7 @@ L'ultimo elemento dello stack deve essere il risultato dell'operazione inversion
 
 ## Eccezioni
 
-1. Potrebbe verificarsi la condizione di stack vuoto, con conseguente lancio dell'eccezione `EmptyStackExcpetion`.
+1. Potrebbe verificarsi la condizione di stack vuoto.
 
 ***
 
@@ -263,10 +261,11 @@ L'ultimo elemento dello stack delle operazioni deve essere il risultato dell'ope
 
 ## Eccezioni:
 
-1. Potrebbe verificarsi la condizione di stack vuoto, con conseguente lancio dell'eccezione `EmptyStackExcpetion`.
+1. Potrebbe verificarsi la condizione di stack vuoto.
 
 ---
 ---
+
 # UC-200 - Stack manipulation
 
 ## Descrizione
@@ -288,7 +287,7 @@ Lo stack viene modificato secondo quanto previsto dalla funzione richiesta.
 
 ## Eccezioni
 
-1. Potrebbe accadere la condizione di stack vuoto, con conseguente lancio dell'eccezione `EmptystackException`.
+1. Potrebbe accadere la condizione di stack vuoto.
 
 ***
 
@@ -364,7 +363,7 @@ In posizione $k$, cioè quella dell'elemento più in cima allo stack, verrà rip
 
 ## Eccezioni
 
-1. Potrebbe accadere la condizione di insufficiente quantità di elementi, con conseguente lancio dell'eccezione `NotEnoughItemsException`.
+1. Potrebbe accadere la condizione di insufficiente quantità di elementi.
 
 ***
 
@@ -389,7 +388,7 @@ L'ultimo elemento dello stack è una copia dell'attuale penultimo elemento.
 
 ## Eccezioni
 
-2. Potrebbe verificarsi una condizione di stack vuoto, con conseguente lancio dell'eccezione `EmptyStackException`.
+2. Potrebbe verificarsi una condizione di stack vuoto.
 
 ***
 
@@ -414,7 +413,7 @@ L'ultimo elemento dello stack è una copia dell'attuale terzultimo elemento.
 
 ## Eccezioni
 
-2. Potrebbe verificarsi una condizione di stack vuoto, con conseguente lancio dell'eccezione `EmptyStackException`.
+2. Potrebbe verificarsi una condizione di stack vuoto.
 
 ---
 ---
@@ -432,7 +431,7 @@ Deve esserci almeno un elemento nello stack.
 ## Sequenza Ordinata
 
 1. L'utente richiede l'operazione di salvataggio in una variabile;
-2. Il sistema effettua l'operazione di pop/top dallo stack dell'ultimo elemento;
+2. Il sistema effettua l'operazione di top dallo stack dell'ultimo elemento;
 3. viene effettuato lo inserisce nella variabile utilizzata dall'utente.
 
 ## Postcondizione
@@ -441,7 +440,7 @@ La variabile inserita dall'utente contiene l'ultimo elemento inserito nello stac
 
 ## Eccezioni
 
-1. Potrebbe accadere la condizione di stack vuoto, con conseguente lancio dell'eccezione `EmptystackException`.
+1. Potrebbe accadere la condizione di stack vuoto.
 
 ***
 
@@ -464,6 +463,8 @@ L'utente deve aver valorizzato una variabile.
 
 L'ultimo elemento dello stack corrisponde al valore nella variabile.
 
+La variabile continuerà a mantenere il valore appena pushato nello stack.
+
 ## Eccezione
 
 1. Potrebbe verificarsi la condizione per la quale la variabile non è valorizzata, **unicamente nella versione con l'interfaccia da riga di comando**. In tal caso, si lancia l'eccezione `NullVariableExcpetion`, mentre da interfaccia grafica non si renda possibile l'utilizzo di tale variabile (il bottone della variabile deve essere non cliccabile).
@@ -481,16 +482,19 @@ Lo stack deve contenere almeno un elemento.
 ## Sequenza Ordinata
 
 1. L'utente richiede l'operazione di somma in variabile;
-2. Il sistema effettua l'operazione di pop/top dallo stack;
+2. Il sistema effettua l'operazione di top dallo stack;
 3. Viene richiesta l'operazione di somma, utilizzando il valore della variabile e l'ultimo elemento dello stack da operandi;
 4. Il risultato è salvato nella variabile su cui è richiesta la somma.
 
 ## Postcondizione
 
 La variabile su cui si richiede la somma contiene il risultato della somma tra il vecchio contenuto e l'ultimo elemento dello stack.
+
+Se la variabile non è precedentemente inizializzata, conterrà il valore di cui si effettua il top.
+
 ## Eccezioni
 
-1. Potrebbe accadere la condizione di stack vuoto, con conseguente lancio dell'eccezione `EmptystackException`.
+1. Potrebbe accadere la condizione di stack vuoto.
 
 ***
 
@@ -506,14 +510,16 @@ Lo stack deve contenere almeno un elemento.
 ## Sequenza Ordinata
 
 1. L'utente richiede l'operazione di sottrazione in variabile;
-2. Il sistema effettua l'operazione di pop/top dallo stack;
+2. Il sistema effettua l'operazione di top dallo stack;
 3. Viene richiesta l'operazione di sottrazione, utilizzando il valore della variabile e l'ultimo elemento dello stack da operandi;
-4. Il risultato è salvato nella variabile su cui è richiesta la somma.
+4. Il risultato è salvato nella variabile su cui è richiesta la differenza.
 
 ## Postcondizione
 
 La variabile su cui si richiede la sottrazione contiene il risultato della sottrazione tra il vecchio contenuto e l'ultimo elemento dello stack.
 
+Se la variabile non è stata precedentemente inizializzata, conterrà il valore di cui si effettua il top, con il segno invertito.
+
 ## Eccezioni
 
-1. Potrebbe accadere la condizione di stack vuoto, con conseguente lancio dell'eccezione `EmptystackException`.
+1. Potrebbe accadere la condizione di stack vuoto.
