@@ -53,4 +53,4 @@ Nello specifico, i cambiamenti adottati sono stati i seguenti:
 
 Si allega il nuovo diagramma di Gantt che adotta le modifiche appena descritte; la risorsa è consultabile anche nella sezione "Projects" del repository.
 
-![Nuovo Diagramma di Gantt.](https://github.com/nonsonoalessio/CalcolatriceGroup02_ingSw/blob/main/docs/projectPlanning/NewGanttsChart.jpg)  
+![Nuovo Diagramma di Gantt.](https://github.com/nonsonoalessio/CalcolatriceGroup02_ingSw/blob/main/docs/projectPlanning/NewGanttsChart.png)  
