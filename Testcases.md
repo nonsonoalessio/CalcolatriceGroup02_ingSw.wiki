@@ -59,7 +59,9 @@ Si testa l'inversione dei segni, contemplando tutte le possibili combinazioni di
 
 ## `SquareRootFunction`
 
-✅ _Passed test:_ **1**/5.
+✅ _Passed test:_ **5**/5.
+
+Si testa l'operazione di radice quadrata, contemplando tutte le possiili combinazioni di segno; è considerato il caso per la radice di zero.
 
 # Casi di test per le classi in `Stack`
 
