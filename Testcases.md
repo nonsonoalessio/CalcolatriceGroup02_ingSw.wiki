@@ -2,14 +2,16 @@
 
 ## `ComplexNumber`
 
-✅ _Passed tests:_ **6**/6.
+✅ _Passed tests:_ **8**/8.
 
 - `testGetRealPartPositive`: si testa la getter per la parte reale nel caso in cui questa sia positiva;
 - `testGetImaginaryPartPositive`: si testa la getter per la parte immaginaria nel caso in cui questa sia positiva;
 - `testGetRealPartNegative`: si testa la getter per la parte reale nel caso in cui questa sia negativa;
 - `testGetImaginaryPartNegative`: si testa la getter per la parte immaginaria nel caso in cui questa sia negativa;
 - `testToCartesian`: si testa la funzione di conversione di un numero complesso dalla forma trigonomentrica alla forma cartesiana;
-- `testToTrigonometric`: si testa la funzione di conversione di un numero complesso dalla forma algebrica alla forma trigonometrica.
+- `testToTrigonometric`: si testa la funzione di conversione di un numero complesso dalla forma algebrica alla forma trigonometrica;
+- `testFromString`: si testa il metodo per ricavare un numero complesso a partire da `String` in input dall'interfaccia grafica;
+- `testToString`: si testa il metodo per convertire in `String` stampabile un numero complesso.
 
 ## `SumFunction`
 
