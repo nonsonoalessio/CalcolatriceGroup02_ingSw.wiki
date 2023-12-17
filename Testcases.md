@@ -1,3 +1,5 @@
+**Nota:** _non disponendo di tool automatici per il test della UI, si adotta una strategia di test manuale della stessa, con dimostrazione in sede di presentazione del progetto._
+
 # Casi di test per le classi in `Arithmetics`
 
 ## `ComplexNumber`
