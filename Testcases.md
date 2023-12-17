@@ -1,5 +1,5 @@
 
-**Nota:** _non disponendo di tool automatici per il test della UI, si adotta una strategia di test manuale della stessa, con dimostrazione in sede di presentazione del progetto._
+**Nota:** _non disponendo di tool automatici per il test della UI, si adotta una strategia di ispezione manuale della stessa, con dimostrazione in sede di presentazione del progetto._
 
 # Casi di test per le classi in `Arithmetics`
 
@@ -46,7 +46,7 @@ Si ravvisa la necessità di provare tutte le combinazioni di segno in quanto il 
 
 ## `DivisionFunction`
 
-✅ _Passed tesst:_ **45**/45.
+✅ _Passed tests:_ **45**/45.
 
 I test studiati mirano a testare i casi in cui: 
 - vi siano due numeri reali, con tutte le possibilità di segno (entrambi positivi, entrambi negativi, uno positivo e uno negativo);
@@ -58,13 +58,13 @@ Si ravvisa la necessità di provare tutte le combinazioni di segno in quanto il 
 
 ## `InvertMarkFunction`
 
-✅ _Passed test:_ **7**/7.
+✅ _Passed tests:_ **7**/7.
 
 Si testa l'inversione dei segni, contemplando tutte le possibili combinazioni di segno, di numeri complessi, reali puri e immaginari puri. Si testa anche il caso dello zero.
 
 ## `SquareRootFunction`
 
-✅ _Passed test:_ **5**/5.
+✅ _Passed tests:_ **5**/5.
 
 Si testa l'operazione di radice quadrata, contemplando tutte le possiili combinazioni di segno; è considerato il caso per la radice di zero.
 
@@ -72,7 +72,7 @@ Si testa l'operazione di radice quadrata, contemplando tutte le possiili combina
 
 ## `OperationsStack`
 
-✅ _Passed test:_ **10**/10.
+✅ _Passed tests:_ **10**/10.
 
 Si testano tutte le operazioni che è possibile effettuare sullo stack. Il test viene effettuato ottenendo la collezione "pura", utilizzata per realizzare lo stack, per ricavare il valore "expected" del test case.
 
@@ -80,6 +80,6 @@ Si testano tutte le operazioni che è possibile effettuare sullo stack. Il test 
 
 ## `VariableTable`
 
-✅ _Passed test:_ **6**/6.
+✅ _Passed tests:_ **6**/6.
 
 Si testano tutte le operazioni che è possibile effettuare sulle variabili. Il test viene effettuato considerando l'array (reso `public`), utilizzato per rappresentare le variabili.
